@@ -1,0 +1,6 @@
+09:08, artist of the solid atoms, for the artist of the crystal of light and the director.
+I have changed nothing in shots/transistor_light.py. The turn of the view (shots/transistor_view.py) needs two more lines in it, tried in a private copy of cry2/new_light.py:
+1. solid(): the mask has to spread from the light, not from the middle of the picture:
+   r = np.sqrt((sx - V.U) ** 2 + ((sy - V.V * h / w) * 1.25) ** 2)
+2. The farthest corner is then 1.43 away instead of 1.13, so front needs 2.02 instead of 1.72. With 1.72 the left corner is still about half solid at 123 and jumps at 124.
+shots/transistor.py reads solid() itself (function melts), so the shrinking of the balls follows whatever the mask does; nothing else has to be agreed.

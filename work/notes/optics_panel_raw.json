@@ -1,0 +1,279 @@
+[
+ {
+  "severity": "ruins it",
+  "found_by": "supervisor_optics_wafer",
+  "frames_in_the_shot": [
+   19,
+   20,
+   50,
+   62,
+   80,
+   95,
+   101
+  ],
+  "title": "Violet light hangs in the machine like a theatre curtain",
+  "whats_wrong": "From the facet mirror to the mirror tower the light is a visible violet sheet with straight sides and vertical folds. In 842 it falls from the slit across the chuck and the rails (x 1080-1700, y 250-1080) like a second picture laid over the first. In 872 it stands as purple smoke across the upper left half (x 640-1500, y 0-600) and takes the contrast out of the wall behind. In 812 it hangs below the ring (x 1270-1620, y 920-1080). It is the first thing that says computer graphics, and the brief itself calls glowing violet beams the cliche insiders laugh at.",
+  "suggested_fix": "In shots/optics.py, line 121 (K.beam): streak to 0, crisp to 0, power to about a tenth, soft on both sides, and no beam that crosses the picture in front of M1. Tell the light through what it touches: a hard glint that runs along blade edges, bolt heads and mirror rims as the camera passes. Keep lavender only as a faint tint in the shadows.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_020.png, optics_050.png, optics_062.png and optics_080.png in the same folder; enlargements /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_optics_wafer/z_o020_beam.png, z_o050_beam.png, z_o050_plate.png, z_o080_haze.png. The ZEISS photographs /private/tmp/claude-501/s/198567252156/scratchpad/euvref/conradi/ill-07.png and /private/tmp/claude-501/s/198567252156/scratchpad/euvref/conradi/pob-07.png show neutral metal in clear air, no coloured haze at all."
+ },
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "supervisor_optics_wafer",
+  "frames_in_the_shot": [
+   103,
+   112,
+   116
+  ],
+  "title": "The last cone is a lavender plastic tunnel",
+  "whats_wrong": "In 904 we look into a perfectly concentric stack of smooth lavender rings around a glowing white ring (x 1065-1440, y 305-740). There are no turning marks, no joints and no real screw heads, only a ring of small dark squares, and everything has the same milky tone. It reads as a loudspeaker or a science-fiction portal. Fine ruler-like ticks stand around the outer edge (x 1780-2120, y 320-1070 and x 400-660, y 700-1070); they look like the separate steps of the motion blur.",
+  "suggested_fix": "Neutral turned metal with fine concentric tool marks that give a bow-tie highlight, real screw heads, black gaps between the steps, and one cable or sensor that breaks the symmetry. Hold the camera about 10 degrees off the axis until the veil comes. Violet only as a thin line on the edges next to the light. At least twice the motion steps here.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_112.png; enlargements /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_optics_wafer/z_o112_core.png and z_o112_ticks.png. In /private/tmp/claude-501/s/198567252156/scratchpad/euvref/conradi/pob-07.png the bottom ring of the real optics is neutral, polished, turned metal with sharp bright and dark reflections."
+ },
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "supervisor_optics_wafer",
+  "frames_in_the_shot": [
+   5,
+   8,
+   20,
+   34,
+   41
+  ],
+  "title": "The facet mirror reads as stacks of coins, not as mirrors",
+  "whats_wrong": "In 800 the four columns look like stacks of coins or lit LED strips, because the reflections break into short white and lilac dashes like brickwork. In 812 the lower blades of the second column (x 1020-1400, y 300-800) are nearly all the same flat matt lavender grey, so they read as painted slats. Hardly any blade mirrors something one can recognise, and neighbours differ only in brightness.",
+  "suggested_fix": "In shots/optics.py, line 50: haze from .15 to almost 0. Make each blade a sharp dark mirror that carries one small clean image of the bright focus or a piece of the housing, at a different place on each blade. Show the thickness of the blade and a polished, lit edge. Only about one blade in ten fully bright.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_008.png and optics_020.png in the same folder; enlargements /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_optics_wafer/z_o008_facets.png and z_o020_facet.png. The sheet /private/tmp/claude-501/s/198567252156/scratchpad/brief/ref_euv.md asks for mirror-polished crescents, each tilted differently so that neighbours reflect different things. I saw no photograph of the facets themselves."
+ },
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "supervisor_optics_wafer",
+  "frames_in_the_shot": [
+   27,
+   34,
+   41,
+   71,
+   80,
+   95
+  ],
+  "title": "The mirror glass looks like orange soap",
+  "whats_wrong": "In 872 the body of M1 (x 930-1860, y 170-760) is a saturated tangerine block with soft rounded edges and an even inner glow, like soap or wax. In 826 the tower mirror (x 1320-1960, y 760-1000) is blood red, so the same glass has two colours. Measured: film hue 15 to 17 degrees at saturation .76 to 1, the red one about 0 degrees; the real glass 20 to 35 degrees at .2 to .38. Small slip on the back of M6: the engraved centre cross runs into the first 0 of M6-0440 (about x 1650, y 1000).",
+  "suggested_fix": "One glass for all mirrors: honey brown, hue 25 to 30 degrees, saturation .3 to .45, clear enough to see drilled holes and the far side inside. Flat ground faces with crisp narrow chamfers that catch the light. Add the small metal clips. Cut the inner glow to about a third. Move the label clear of the cross.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_080.png and optics_034.png in the same folder; side by side with the real glass in /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_optics_wafer/cmp_amber.png; label in z_o080_m6.png there. The ZEISS photograph /private/tmp/claude-501/s/198567252156/scratchpad/euvref/conradi/pob-07.png shows honey-brown clear glass with drilled bores visible inside, crisp ground edges and small metal clips."
+ },
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "supervisor_optics_wafer",
+  "frames_in_the_shot": [
+   49,
+   50,
+   62,
+   96,
+   112,
+   115
+  ],
+  "title": "The slit of light is a white paper strip",
+  "whats_wrong": "In 842 the slit on the reticle (x 1255-1580, y 185-320) is an even chalk-white band with hard sides, square ends and small tick marks. It lights neither the reticle nor the clips nor the chuck beside it. In 854 it breaks into about ten bars like piano keys (x 1230-1565, y 0-220). In 904 it is a clean white stroke in the centre of the cone (x 1235-1262, y 445-575) that looks drawn with a pen tool.",
+  "suggested_fix": "Give it a soft profile across its width and fade the last tenth at both ends. Bring the level down so that the mask pattern shows through, and add a weak spill on the reticle, the clips and the cone wall. Use enough motion steps that the bars in 854 merge into one smear.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_050.png, optics_062.png and optics_112.png in the same folder; enlargements /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_optics_wafer/z_o050_reticle.png, z_o062_slit.png, z_o112_core.png. The measured slit in /private/tmp/claude-501/s/198567252156/scratchpad/euvref/conradi/h-16.png is an arc that falls off softly to both sides and both ends."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "viewer",
+  "frames_in_the_shot": [
+   7,
+   15,
+   24,
+   34
+  ],
+  "title": "The mirrors do not read as mirrors",
+  "whats_wrong": "I see four stacks of curved dark plates: poker chips, CDs, books on a shelf. Nothing recognisable is reflected in them, no light arrives and none leaves, so the word 'Mirrors' in the label explains nothing. The orange mirror at 866-881 shows how it should feel.",
+  "suggested_fix": "Let the violet flash that brought us here sweep over the blades in a wave, each blade catching a small bent image of the star one after the other, and let the light visibly travel on to the next mirror. The longer shot gives the time for it.",
+  "evidence": "Looked at optics_008.png, optics_020.png and optics_034.png in /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/, crop /private/tmp/claude-501/s/198567252156/scratchpad/panel/viewer/p_o020.png and sheet /private/tmp/claude-501/s/198567252156/scratchpad/panel/viewer/s_opt.png. In the real photograph of a large curved mirror, /private/tmp/claude-501/s/198567252156/scratchpad/euvref/coll-1.png, one glance is enough, because the room bends in it."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "editor",
+  "frames_in_the_shot": [
+   49,
+   50,
+   61,
+   62
+  ],
+  "title": "The reticle, the heart of the machine, sits small in a corner",
+  "whats_wrong": "In still 050 the plate with the pattern is a tilted little shape near the upper edge, about a sixth of the picture's width, and a blurred mirror covers the right third. In still 062 it is already leaving the frame. Nobody will understand that the chip's pattern comes from here.",
+  "suggested_fix": "When the camera gets its longer hold, frame the plate two to three times as large, within 10 degrees of upright, in the middle third, with the blurred mirror covering no more than a tenth of the picture. Let the curved strip of light travel once across the pattern during the hold.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/editor/st_opt.png; stills optics_050.png and optics_062.png in /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/. The amber mirror in optics_080.png (film 872) shows how large and free a hero should stand."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "engineer",
+  "frames_in_the_shot": [
+   47,
+   50,
+   54,
+   56,
+   58,
+   61
+  ],
+  "title": "The reticle is held by little screwed clips",
+  "whats_wrong": "Small white metal brackets, each with a screw, sit round the reticle window and reach over the gap to its edge. In still 050 I count at least six, for example at (1370, 65), (1180, 120), (1075, 325), (1148, 433) and (1393, 503). A plate that is accelerated this hard and must stay flat to nanometres is held from behind by an electrostatic chuck. Clips would shed particles straight onto the pattern. An ASML colleague will point at it.",
+  "suggested_fix": "Delete all clips and their screws. Leave a clean narrow dark gap round the plate. The two small plates with line marks may stay in the frame, they read as alignment marks.",
+  "evidence": "Looked at /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_050.png and the enlargement /private/tmp/claude-501/s/198567252156/scratchpad/panel/engineer/o50_ret.png. Reference /private/tmp/claude-501/s/198567252156/scratchpad/brief/optics.md line 4 ('held face-down in its chuck') and /private/tmp/claude-501/s/198567252156/scratchpad/brief/ref_euv.md line 121 (reflective, hangs face down). That nothing grips the edge is my own machine knowledge."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "engineer",
+  "frames_in_the_shot": [
+   94,
+   97,
+   100,
+   102,
+   104
+  ],
+  "title": "The disc of round mirror buttons never reads",
+  "whats_wrong": "The pupil mirror, a disc of about 800 small round buttons that glitters like sequins, is one of the two things an insider waits for here. It appears only cut off at the right edge, as a patch of slanted white rods, for about ten frames. Nobody will know it is a mirror.",
+  "suggested_fix": "The shot is getting longer anyway: spend 8-10 of the new frames with this disc fully in the picture and nearly still, so that single round buttons, each with its own tilt and brightness, can be seen.",
+  "evidence": "Looked at /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_096.png (right edge, about x 2200-2560, y 570-980) and /private/tmp/claude-501/s/198567252156/scratchpad/panel/engineer/s_final_opt.png (889, 896). Reference /private/tmp/claude-501/s/198567252156/scratchpad/brief/ref_euv.md lines 89 and 119 (round buttons about 10 mm across, each at its own tilt, sequin-like glitter)."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_optics_wafer",
+  "frames_in_the_shot": [
+   1,
+   4,
+   112,
+   116,
+   117,
+   119
+  ],
+  "title": "Two empty colour screens within five seconds, and the slit turns behind the second",
+  "whats_wrong": "The shot begins with a blank violet-white picture (793-796) and ends in a flat lavender one (909 and 911 show no structure at all). Both read as an editing dissolve and break the single fall. Behind the second one the slit changes direction: it stands upright in the cone in 904 and lies across the wafer from 918 on.",
+  "suggested_fix": "Keep a picture inside the light: a hot centre with falloff, a lens ghost, the rim of the cone sliding past the lens. Cut the fully blank part to one frame. Roll the camera visibly in the cone, or build the slit there in the direction it has on the wafer.",
+  "evidence": "Draft frames in /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_optics_wafer/s2_optics_a.png, s2_optics_e.png, s2_optics_f.png and s1_arc_a.png; still /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_112.png."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_optics_wafer",
+  "frames_in_the_shot": [
+   7,
+   8,
+   20,
+   34,
+   39
+  ],
+  "title": "The floor of the facet dish is empty black",
+  "whats_wrong": "Around the four columns there is almost nothing: an even blue-black area without a seam, a tool mark or a reflection (812: x 50-650, y 0-700 and x 2250-2560, y 0-400; 826: x 0-600, y 0-560). A fifth of the picture in 812 is darker than 14 of 255. Only the narrow strip in the middle has a few screws. The columns float and the scale is lost.",
+  "suggested_fix": "A milled base plate at 5 to 10 percent grey with tool marks, counterbored screws, the small actuator rods below the blades, a flat cable and a cooling line, with a faint light along one side.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_008.png, optics_020.png and optics_034.png in the same folder. In the ZEISS photographs /private/tmp/claude-501/s/198567252156/scratchpad/euvref/conradi/ill-07.png and /private/tmp/claude-501/s/198567252156/scratchpad/euvref/conradi/pob-07.png nearly every metal face shows bolts, bores or tool marks."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_optics_wafer",
+  "frames_in_the_shot": [
+   31,
+   34,
+   41
+  ],
+  "title": "Nothing is in focus in the close pass over the facets",
+  "whats_wrong": "In 826 the blades (x 150-1990, y 0-740) run into each other like oil paint, and the mirror below (x 1290-1960, y 710-1080) is soft as well. Only the screws on the ring come near to sharp, and they are doubled. A camera always has one sharp plane; here the eye finds none. On top of the smear lie hard-cornered white lozenges (x 1620-1890, y 60-480) that do not blur along with the rest.",
+  "suggested_fix": "Put the focus on the blade edges about a third of the way in and let only what is nearer and farther go soft. More motion steps and more samples before the noise filter, so that the edge of a blade stays one line and the highlights smear with it.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_034.png; enlargements /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_optics_wafer/z_o034_blades.png and z_o034_ring.png."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_optics_wafer",
+  "frames_in_the_shot": [
+   75,
+   80,
+   87
+  ],
+  "title": "The polished face of M1 looks like a pane you see through",
+  "whats_wrong": "The mirror face (872: x 950-1800, y 165-480) shows the same perforated wall in the same violet tone and the same brightness as the wall behind it, and its far rim is hard to find. So the mirror reads as an open frame or a sheet of glass, and the most important object of the shot gets lost.",
+  "suggested_fix": "Tilt the mirror or move the lamp so that it reflects something clearly brighter or darker than the wall, for example one clean lamp strip next to a dark gap. Show the narrow ground chamfer all the way round, lit on the far side.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_080.png; enlargement /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_optics_wafer/z_o080_m1.png."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_optics_wafer",
+  "frames_in_the_shot": [
+   77,
+   80,
+   87
+  ],
+  "title": "The holes in the plate look like coins lying on it",
+  "whats_wrong": "In 872 the weight-saving holes (x 850-1480, y 700-900) are dark matt discs, close to the tone of the plate, with a thin bright line on the far side like the edge of a coin. The rim of the plate is about 90 pixels thick, but the wall inside each hole only about 12, so the holes do not seem to go through the plate.",
+  "suggested_fix": "Real bores as deep as the plate: at this angle the far wall should fill most of the hole, with a turned surface that reflects in stripes and a small lit chamfer. Where one can see through, show black or the orange of M6 below.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_080.png; enlargements /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_optics_wafer/z_o080_thick.png and z_o080_holes.png. In /private/tmp/claude-501/s/198567252156/scratchpad/euvref/conradi/pob-07.png the big holes show a deep bright bore wall and what lies behind."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_optics_wafer",
+  "frames_in_the_shot": [
+   6,
+   8,
+   9,
+   62,
+   94,
+   96,
+   98
+  ],
+  "title": "Confetti and combs in the motion blur",
+  "whats_wrong": "Hard-edged pale shards sit among softly blurred parts like cut paper: in 800 at x 2035-2125, y 320-345, at x 2157, y 255 and at x 2216, y 310; in 888 at x 1905-1945, y 560-640 and x 1925-1950, y 945-1020. In 854 the bolts leave rows of separate dashes (x 650-1250, y 480-800). A camera leaves one smooth streak. All of this is in the sharp stills.",
+  "suggested_fix": "More motion steps in the fast stretches, a limit on very small, very bright glints before the blur, and rounded bolt heads so that the highlight is a dot and not a hard facet.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_008.png, optics_062.png and optics_096.png in the same folder; enlargement /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_optics_wafer/z_o008_shards.png."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_optics_wafer",
+  "frames_in_the_shot": [
+   49,
+   50,
+   60
+  ],
+  "title": "The rainbow on the reticle is three stripes",
+  "whats_wrong": "In 842 the colour on the mask (x 1290-1370, y 105-440) is a red, a green and a blue stripe side by side with fine scan lines and almost no yellow or cyan between them. It looks like a faulty screen.",
+  "suggested_fix": "Compute the colour over the whole spectrum (a dozen steps from violet to red) and not as three separate colours, soften it, cut it to about a third and let it follow the blocks of the mask pattern. A dark mirror with a hint of colour is enough.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_050.png; enlargements /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_optics_wafer/z_o050_reticle.png and z_o050_plate.png. The sheet /private/tmp/claude-501/s/198567252156/scratchpad/brief/ref_euv.md describes a dark neutral mirror with a slightly darker printed area and muted green-to-red colour."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_optics_wafer",
+  "frames_in_the_shot": [
+   93,
+   96,
+   103
+  ],
+  "title": "The pupil mirror is a graphic equaliser",
+  "whats_wrong": "At the right of 888 (x 2195-2420, y 680-980) the round mirror buttons have become white capsules with hard ends, nearly all equally bright and parallel, on a dark grid. They read as LEDs or the display of an equaliser.",
+  "suggested_fix": "Round buttons in rings, each with its own tilt: a few bright, many dim, some black. Streaks with soft ends and a brightness that differs from button to button.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_096.png. The measured pupil in /private/tmp/claude-501/s/198567252156/scratchpad/euvref/conradi/pup-16.png shows round spots in rings with soft falloff."
+ },
+ {
+  "severity": "polish",
+  "found_by": "engineer",
+  "frames_in_the_shot": [
+   76,
+   80,
+   83,
+   88
+  ],
+  "title": "The back of the big mirror looks like a space telescope",
+  "whats_wrong": "The large amber mirror in front (marked M6) shows its back full of open triangular pockets. That is how lightweight mirrors for telescopes look. Mirrors for lithography need stiffness and even temperature more than low weight, so to my knowledge they are full blocks with a ground back.",
+  "suggested_fix": "Check the ZEISS photographs first. If they show no pockets, close the back: a finely ground, slightly translucent amber surface with three glued metal pads and a few small bores. Keep the engraved mark.",
+  "evidence": "Looked at /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_080.png (lower right) and /private/tmp/claude-501/s/198567252156/scratchpad/panel/engineer/s_final_opt.png (875). Reference /private/tmp/claude-501/s/198567252156/scratchpad/brief/ref_euv.md line 90 (finely ground matte body) mentions no pockets. My own knowledge, not checked against a photograph, so medium confidence."
+ },
+ {
+  "severity": "polish",
+  "found_by": "engineer",
+  "frames_in_the_shot": [
+   44,
+   50,
+   56,
+   61
+  ],
+  "title": "Bare copper coils beside the reticle",
+  "whats_wrong": "Rows of shiny naked copper windings run along both sides of the reticle stage, left at 842 and right at 848-853. Motor coils in this vacuum are sealed in, because bare windings and their lacquer would give off gas and particles next to the mirrors. They look handsome but like an open motor on a workbench.",
+  "suggested_fix": "Lay a thin dark cover over them, metal or black resin, through which the oval shapes can still be guessed, and keep a small copper glint only at the cable ends.",
+  "evidence": "Looked at /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/optics_050.png (left edge and right at about (1830, 680)) and /private/tmp/claude-501/s/198567252156/scratchpad/panel/engineer/s_final_opt.png. The reference sheets mention only magnetic levitation in vacuum (/private/tmp/claude-501/s/198567252156/scratchpad/brief/ref_euv.md line 66), the sealed coils are my own machine knowledge."
+ }
+]

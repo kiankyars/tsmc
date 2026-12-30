@@ -1,0 +1,213 @@
+{
+ "keep": [
+  "Wafer to wiring (wafer 119-132, wiring 1-11): same view width (54 micrometres on both sides) and the same growth of 12 to 14 % per frame. This is the model for all other joins.",
+  "Wiring 7-157: the copper city, above all the canyon view (52-67) and the last wires with their cobalt-blue skin (141-156)."
+ ],
+ "rejected": [
+  "Trim about 36 frames from the vehicle passage (cleanroom 121-185): a matter of taste, and it would cost a passage that engineer, viewer and the cleanroom supervisor name as a strength.",
+  "The violet and turquoise and the fog at the pond are invented: the real lake photos show both. Only their shape and place are wrong, and that is listed.",
+  "Regrade the yellow hall towards lemon and lift it a third of a stop: measured against nine photos the hue is right. Only the missing blue and the dark ceiling are listed.",
+  "Drop the exposure arc because nothing would be visible during exposure: the brief asks for an arc that sweeps field by field, and three experts love it. Only its hard blinking is listed.",
+  "The rainbow on the wafer is too strong: real wafer photos are just as strong. Only the continuous neon bars are listed.",
+  "Ragged bubbles of the plasma are beautiful and should stay (viewer, motion): the photos show smooth shells without threads. The rhythm of the pulses stays.",
+  "The holes in the vehicle cover look random: the real vehicle has the same irregular pattern.",
+  "The middle levels of the wiring need long wires: the references show mostly short pieces with round ends there.",
+  "Glass is missing between the wires: the brief shows the city with the glass etched away, with thin films and haze.",
+  "The blue-grey metal at the bottom of the wiring is wrong: it is the cobalt skin and correct. Only a bridge is suggested, as polish.",
+  "The bare copper coils and the pocketed back of the mirror look unfinished: they are the best materials of the optics shot.",
+  "The fins are missing in the reflection of the hero droplet: they are visible in still 178.",
+  "The haze pops at wiring 69 to 70 (film 1102 to 1103): not visible there. The other three places are listed.",
+  "The office windows are flat bright strips: the real photo looks the same.",
+  "Light all the trees in the park: the brief wants almost black crowns. Only their outlines are listed.",
+  "Standing pictures, jumps and single-frame flashes at film 1-237, 332-556, 1005-1033 and 1538-1584: these are held stand-in pictures of the draft, not findings.",
+  "The fan deck itself, the way out of the cleanroom (film 530-560), the small droplet (film 697-715) and the flat disc (film 755-773): the director is already redoing them, so only the joins of the fan deck are listed.",
+  "Softness, grain and small smears that come only from the small size of the draft."
+ ],
+ "issues": [
+  {
+   "title": "The copper looks like tea in jars and orange plastic",
+   "frames": [
+    29,
+    50,
+    72,
+    92,
+    117
+   ],
+   "whats_wrong": "Blocks look see-through and glow from inside, for example still 72 at (1600-1840,530-800); others are flat orange without highlights, as in still 92.",
+   "what_reality_shows": "Copper is opaque. In light it is pale pink to peach with sharp highlights; only the narrow gaps between two wires glow deep orange.",
+   "suggested_fix": "Fully opaque metal, roughness .15 to .3, long strip lights that draw highlights along the wires, orange only in the gaps.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_wiring_transistor",
+    "viewer"
+   ],
+   "checked": "Confirmed at full size in stills 72 and 92. The city as a whole is a strength, so change the material, not the layout."
+  },
+  {
+   "title": "The exit is a blank blue curtain, then black",
+   "frames": [
+    155,
+    158,
+    160,
+    165
+   ],
+   "whats_wrong": "In the last frames we see smooth blue surfaces and a ladder-like shape without scale or detail, then the picture goes black.",
+   "what_reality_shows": "Under the lowest wires come the contacts, the gates and the transistors themselves.",
+   "suggested_fix": "Let the gap between the last two wires open onto the first row of transistors, with a small bright point to aim at that is still there after the join.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_wiring_transistor",
+    "viewer",
+    "editor",
+    "motion"
+   ],
+   "checked": "Confirmed in still 158 and frame by frame."
+  },
+  {
+   "title": "Copper grain like camouflage, stills smeared like oil paint",
+   "frames": [
+    10,
+    24,
+    50,
+    92,
+    112,
+    117
+   ],
+   "whats_wrong": "The grain is a soft blotchy pattern that ignores the wires, and fine parts are smeared by the denoiser.",
+   "what_reality_shows": "In narrow copper lines the grains reach across the whole width of the line and have straight borders, each with its own slight tone.",
+   "suggested_fix": "Grains across the full width of a line with straight borders, more samples, weaker denoising.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_wiring_transistor"
+   ],
+   "checked": "Confirmed at full size in stills 10, 92 and 112."
+  },
+  {
+   "title": "Under the last wires lies a flat blue sheet",
+   "frames": [
+    109,
+    112,
+    140,
+    147
+   ],
+   "whats_wrong": "The bottom of the city is an empty blue plane; the level with the transistors is missing.",
+   "what_reality_shows": "Below the lowest metal lies a dense grid of gates and contacts.",
+   "suggested_fix": "A dark grid of gate and contact rows, slightly out of focus, so that the goal of the dive can be guessed from about 109 on.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_wiring_transistor"
+   ],
+   "checked": "Confirmed at full size in still 140."
+  },
+  {
+   "title": "The view goes stop and go and nods twice",
+   "frames": [
+    9,
+    29,
+    37,
+    53,
+    65,
+    85,
+    117,
+    133,
+    145,
+    165
+   ],
+   "whats_wrong": "The growth of the picture per frame goes 12.7 % (9), .6 % (29), 5.5 % (37), -.5 % (53), 4.2 % (65), .8 % (85), 6.1 % (117), 2.3 % (133), 5.6 % (145), 1.7 % (165). The view lifts from straight down to 12 degrees below level (61), drops back to 50 (117) and lifts again to level (161).",
+   "what_reality_shows": "The brief asks for one falling point and never a stop-start.",
+   "suggested_fix": "An even descent of about 3 to 4 % per frame from 25 to 165. Keep the canyon view (52-67) as the one moment of rest, do not drop back below about 30 degrees after it, and lift once, slowly, at the end.",
+   "severity": "noticeable",
+   "raised_by": [
+    "motion"
+   ],
+   "checked": "Confirmed from the camera data. Standing still is exaggerated: we always slide by 3 to 5 % of the view width per frame, but from 45 to 64 nothing changes in size."
+  },
+  {
+   "title": "The milky film vanishes in one frame",
+   "frames": [
+    95,
+    96,
+    111,
+    112,
+    139,
+    140
+   ],
+   "whats_wrong": "The haze of an insulating layer goes out from one frame to the next, a small pop in brightness (for example 64.1 to 59.5 of 255 at 139 to 140).",
+   "what_reality_shows": "When a camera passes through a thin veil, it thins out over several frames.",
+   "suggested_fix": "In film() in /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/shots/wiring_mats.py, line 267, add a soft ramp over 5 to 8 frames before the camera passes.",
+   "severity": "noticeable",
+   "raised_by": [
+    "motion"
+   ],
+   "checked": "Confirmed at three of the four named places."
+  },
+  {
+   "title": "A candle flame in every plug",
+   "frames": [
+    41,
+    50,
+    69
+   ],
+   "whats_wrong": "Every vertical connection has the same small flame-shaped light inside, as if lit from within.",
+   "what_reality_shows": "The plugs are solid metal; light can only lie on their surface or in the gap beside them.",
+   "suggested_fix": "Take out the inner light, one narrow highlight on the outside, a different one for each plug.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_wiring_transistor"
+   ],
+   "checked": "Confirmed at full size in still 50."
+  },
+  {
+   "title": "The underside of the thick wire looks like a car door",
+   "frames": [
+    21,
+    24,
+    44
+   ],
+   "whats_wrong": "The big wire near us has a smooth moulded underside, with dark sticks and a bright blue square beside it.",
+   "what_reality_shows": "Thick copper wires are flat below, with a thin dark barrier layer and slightly slanted sides.",
+   "suggested_fix": "Flat underside with a thin barrier edge, copper grain, no blue square.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_wiring_transistor"
+   ],
+   "checked": "Confirmed at full size in still 24."
+  },
+  {
+   "title": "Ghost outlines and torn highlights",
+   "frames": [
+    9,
+    10,
+    17,
+    61,
+    73,
+    92,
+    140,
+    162
+   ],
+   "whats_wrong": "Second outlines round the ends of wires, highlights with torn edges, and faint see-through stripes.",
+   "what_reality_shows": "An edge of metal has one outline and a clean highlight.",
+   "suggested_fix": "Remove the overlapping double surfaces at the wire ends and give the highlights more samples.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_wiring_transistor"
+   ],
+   "checked": "Outlines and torn highlights confirmed in stills 10 and 140; the stripes are faint."
+  },
+  {
+   "title": "Copper turns to blue metal without a bridge",
+   "frames": [
+    120,
+    144
+   ],
+   "whats_wrong": "Lay viewers wonder why the copper is suddenly blue-grey.",
+   "what_reality_shows": "The blue is right: the lowest levels carry a pale cobalt skin.",
+   "suggested_fix": "Keep it, but let one or two levels show both, copper core with a pale skin, so that the change explains itself.",
+   "severity": "polish",
+   "raised_by": [
+    "viewer"
+   ],
+   "checked": "Seen, and correct by the references. Only the bridge is missing."
+  }
+ ]
+}

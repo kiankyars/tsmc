@@ -1,0 +1,291 @@
+{
+ "keep": [
+  "Exterior 1-113: composition, lens, height, the glow in the sky, the distance on the left and the near part of the boulevard.",
+  "Exterior: the scrubber vessels with their U-bends and the small lit work spot on the roof, as ideas."
+ ],
+ "rejected": [
+  "Trim about 36 frames from the vehicle passage (cleanroom 121-185): a matter of taste, and it would cost a passage that engineer, viewer and the cleanroom supervisor name as a strength.",
+  "The violet and turquoise and the fog at the pond are invented: the real lake photos show both. Only their shape and place are wrong, and that is listed.",
+  "Regrade the yellow hall towards lemon and lift it a third of a stop: measured against nine photos the hue is right. Only the missing blue and the dark ceiling are listed.",
+  "Drop the exposure arc because nothing would be visible during exposure: the brief asks for an arc that sweeps field by field, and three experts love it. Only its hard blinking is listed.",
+  "The rainbow on the wafer is too strong: real wafer photos are just as strong. Only the continuous neon bars are listed.",
+  "Ragged bubbles of the plasma are beautiful and should stay (viewer, motion): the photos show smooth shells without threads. The rhythm of the pulses stays.",
+  "The holes in the vehicle cover look random: the real vehicle has the same irregular pattern.",
+  "The middle levels of the wiring need long wires: the references show mostly short pieces with round ends there.",
+  "Glass is missing between the wires: the brief shows the city with the glass etched away, with thin films and haze.",
+  "The blue-grey metal at the bottom of the wiring is wrong: it is the cobalt skin and correct. Only a bridge is suggested, as polish.",
+  "The bare copper coils and the pocketed back of the mirror look unfinished: they are the best materials of the optics shot.",
+  "The fins are missing in the reflection of the hero droplet: they are visible in still 178.",
+  "The haze pops at wiring 69 to 70 (film 1102 to 1103): not visible there. The other three places are listed.",
+  "The office windows are flat bright strips: the real photo looks the same.",
+  "Light all the trees in the park: the brief wants almost black crowns. Only their outlines are listed.",
+  "Standing pictures, jumps and single-frame flashes at film 1-237, 332-556, 1005-1033 and 1538-1584: these are held stand-in pictures of the draft, not findings.",
+  "The fan deck itself, the way out of the cleanroom (film 530-560), the small droplet (film 697-715) and the flat disc (film 755-773): the director is already redoing them, so only the joins of the fan deck are listed.",
+  "Softness, grain and small smears that come only from the small size of the draft."
+ ],
+ "issues": [
+  {
+   "title": "The pond looks painted",
+   "frames": [
+    1,
+    48,
+    96,
+    130
+   ],
+   "whats_wrong": "The fog is a thin milky band with frayed edges, teal on the left and lavender on the right. An unbroken neon-like line runs round the whole shore, the middle is a dead navy plate, and the lawn outside the rail is black, so the light seems to touch nothing. The fog has a different shape in every still. The reflections are blurred bars: three rows in 001, one in 096, none in 130, and the warm colonnade beside the water is not mirrored at all.",
+   "what_reality_shows": "Four night photos of the real lake: thick rolling fog 1 to 2 m high with a cauliflower edge, grey-beige over open water and blue-violet only near the rail. The light sits under a handrail on dark leaning posts about every 2 m and shines outwards onto a 2 to 4 m strip of grass, teal to blue-white; the lawn beyond is black. The black water mirrors the office rows window by window and the warm colonnade as blocks.",
+   "suggested_fix": "Model leaning posts with short lamps under the handrail instead of one glowing line, and light a 2 to 4 m strip of grass outside it. Build the fog as low, nearly opaque rolling lobes that stay the same from frame to frame and only drift slowly; violet and teal only within about 2 m of the rail. Make the water a real dark mirror with crisp, vertically stretched window rows and warm colonnade blocks, broken by ripples only in patches.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "editor",
+    "viewer",
+    "supervisor_exterior_plenum"
+   ],
+   "checked": "Confirmed at full size in all four stills, compared with four photos."
+  },
+  {
+   "title": "Pipes and ducts end in mid-air",
+   "frames": [
+    151,
+    170,
+    185,
+    193,
+    200,
+    205,
+    215
+   ],
+   "whats_wrong": "The big pipe racks and ducts on the roof simply stop, and we fly straight at them. In still 200 the racks are cut off at (940-1040,690-760), (1230-1340,540-660) and (1560-1620,490-560), and four ducts end as flat discs at (808,816), (1112,616), (1408,536) and (1693,451).",
+   "what_reality_shows": "Day aerials of Fab 18: racks end in one line on a steel end frame with posts. Ducts step down in diameter through cones and then turn down through an elbow or hood into the roof.",
+   "suggested_fix": "Close every rack with a steel end frame on posts and take its pipes through elbows into curbs in the roof. Step the ducts down with cones at different lengths and end each in an elbow or hood that enters the roof. No open end may be in view.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "engineer",
+    "viewer",
+    "supervisor_exterior_plenum"
+   ],
+   "checked": "Confirmed at full size in stills 170 and 200."
+  },
+  {
+   "title": "Sky and ground belong to two different times of evening",
+   "frames": [
+    1,
+    48,
+    96,
+    130,
+    170,
+    200
+   ],
+   "whats_wrong": "The sky is a soft pink and peach dusk, the buildings are lit as in deep blue hour. Measured: sky top #8190af (saturation .26), low band #cf9f86, but walls #29466a (.61), walls in still 170 #274972 (.65), roofs .52 to .61, steam #3c587f (.52).",
+   "what_reality_shows": "Dusk photos of the same kind of building: under a pink sky the walls are neutral, #4b4a47 to #5e5e5b (saturation .03 to .05); under a violet-blue sky #505a6d (.26). Only under a deep blue sky (#004a82) does a wall reach #172b3b (.60).",
+   "suggested_fix": "Leave the sky alone. Bring walls, roofs and steam down to a saturation of .25 to .35, lift the ground about half a stop, and give faces turned towards the glow a thin peach edge.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_exterior_plenum"
+   ],
+   "checked": "Confirmed by measuring the colours in our stills and in the photos."
+  },
+  {
+   "title": "The last roof picture looks painted",
+   "frames": [
+    217,
+    225,
+    232,
+    238
+   ],
+   "whats_wrong": "Still 232: the shadows are worm-shaped at (540-660,480-500), (815-900,490-550), (650-790,765-900) and (800-870,1030-1070). The hatch we are meant to fall through is a loose white slab without curb, lid or hinge. A piece of a blue ring sticks in at (1425-1665,1035-1080).",
+   "what_reality_shows": "A roof hatch has a raised curb, a lid on hinges and a handle. Supports throw straight, narrow shadows that begin at their feet.",
+   "suggested_fix": "More samples and weaker denoising for these frames, straight contact shadows under the supports, a real hatch with curb, lid and hinges, and no blue ring.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_exterior_plenum"
+   ],
+   "checked": "Confirmed at full size in still 232."
+  },
+  {
+   "title": "The far boulevard is a white spear",
+   "frames": [
+    1,
+    48,
+    96,
+    130
+   ],
+   "whats_wrong": "The main road runs to the horizon as one ruler-straight white line, and its tip at (1533,215) stands bright and sharp above the haze. The second street is three loose bars at (1497-1535,268-358).",
+   "what_reality_shows": "At 3 to 5 km haze dims and colours the lights, traffic thins out into single points, and a road bends or disappears behind buildings.",
+   "suggested_fix": "Put the haze over the road as over everything else, thin out the traffic with distance, let the road bend or vanish at 3 to 5 km, and either connect the second street or take it out.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_exterior_plenum",
+    "viewer"
+   ],
+   "checked": "Confirmed in all four stills."
+  },
+  {
+   "title": "The striped walls are one stamp repeated",
+   "frames": [
+    1,
+    96,
+    170
+   ],
+   "whats_wrong": "Eight black bars plus a group of grey ones, the same on every wall. The lower ends are ragged and the bars hang from a thick black ledge.",
+   "what_reality_shows": "Day photos: stripes in two widths and about four greys fill their whole band from joint to joint, clean at top and bottom.",
+   "suggested_fix": "Lay out the stripes per building in two widths and four greys, end them at panel joints at top and bottom, and drop the black ledge to a thin shadow line.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_exterior_plenum"
+   ],
+   "checked": "Confirmed at full size in stills 001, 096 and 170."
+  },
+  {
+   "title": "The brightest thing is not where we go",
+   "frames": [
+    1,
+    48,
+    96,
+    113,
+    151,
+    170,
+    185
+   ],
+   "whats_wrong": "For the first 113 frames the round office building is the brightest thing in the picture, but the dive goes past it. From 151 to 185 the frame is filled by a dark curved roof lower left and a black park, so the dive has no subject.",
+   "what_reality_shows": "The brief asks for a clear subject in every frame, and for one falling point.",
+   "suggested_fix": "Take the round building down by about one stop, put a small warm work light at the hatch we aim for and let it be visible from frame 1, and give the curved roof and the park a little detail while we pass.",
+   "severity": "noticeable",
+   "raised_by": [
+    "editor",
+    "viewer"
+   ],
+   "checked": "Confirmed. In the draft the passage is built from held pictures, so judge the pull of the dive again once it moves."
+  },
+  {
+   "title": "The flight path has a corner before the roof",
+   "frames": [
+    226,
+    228,
+    230,
+    231,
+    232,
+    234,
+    236
+   ],
+   "whats_wrong": "The path turns from nearly level to straight down almost at once: up to 18.8 degrees per frame at 231, and the sinking speed rises from about .4 to 3.3 m per frame within some eight frames.",
+   "what_reality_shows": "The brief asks for a path that is smooth to the second derivative, never a kink.",
+   "suggested_fix": "Begin the downturn at about 210 and keep it under 6 degrees per frame. The speed itself is fine.",
+   "severity": "noticeable",
+   "raised_by": [
+    "motion"
+   ],
+   "checked": "Confirmed from the camera data. It cannot be seen in the draft, because these pictures are held."
+  },
+  {
+   "title": "Steam is a smooth blue smudge",
+   "frames": [
+    1,
+    96,
+    170
+   ],
+   "whats_wrong": "The steam has no billows and ends in spikes, car headlights shine through it like confetti, and the fan stacks below it look like closed lids, so nothing explains where it comes from.",
+   "what_reality_shows": "Cooling tower steam is dense and lumpy at the mouth, takes its colour from the sky and the lamps below, and only thins out further up. From above one looks into open round stacks with a fan inside.",
+   "suggested_fix": "Dense, lumpy start at an open stack with a visible fan, thinning out with height. No car lights through the dense part. Bring its blue down together with the walls.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_exterior_plenum"
+   ],
+   "checked": "Confirmed in all three stills."
+  },
+  {
+   "title": "Roof equipment is placed, not connected",
+   "frames": [
+    1,
+    96,
+    130,
+    170
+   ],
+   "whats_wrong": "The scrubber groups stand free on the roof without duct or drain, and the same group appears about 25 times. White boxes are scattered at random, and the pipes along the parapet are bright blue.",
+   "what_reality_shows": "On real roofs everything hangs on a duct or a pipe rack and stands in rows on steel frames; pipes are grey or bare metal.",
+   "suggested_fix": "Connect each group to a duct and a rack, use at least four variants, line the boxes up along the racks on frames, and make the parapet pipes grey.",
+   "severity": "noticeable",
+   "raised_by": [
+    "engineer",
+    "supervisor_exterior_plenum"
+   ],
+   "checked": "Confirmed. The repetition shows best in stills 001 and 170."
+  },
+  {
+   "title": "Lamp pools in two colours with a scalloped edge",
+   "frames": [
+    200,
+    232
+   ],
+   "whats_wrong": "Salmon and white pools of light lie side by side at random, and their edge is scalloped.",
+   "what_reality_shows": "One installation has one type of lamp: one colour and a soft round fall-off without an edge.",
+   "suggested_fix": "One lamp colour per roof, a soft fall-off, and a visible lamp head for every pool.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_exterior_plenum"
+   ],
+   "checked": "Confirmed at full size in both stills."
+  },
+  {
+   "title": "Trees are black blots and the park is a hole",
+   "frames": [
+    170
+   ],
+   "whats_wrong": "The shrubs and tree crowns have no shape, so the park reads as a hole in the picture.",
+   "what_reality_shows": "Crowns at this hour really are almost black, but their outlines stay readable, and near lamps one side of the crown is lit.",
+   "suggested_fix": "Lift only the crown tops a little towards the sky colour and light the crowns that stand next to lamps. Do not light the whole park.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_exterior_plenum",
+    "viewer"
+   ],
+   "checked": "Confirmed, but half of it is right: the brief wants almost black crowns. Only the missing outline is the fault."
+  },
+  {
+   "title": "Cranes are strings of dots",
+   "frames": [
+    1,
+    96
+   ],
+   "whats_wrong": "The cranes in the distance are rows of light points, their steel lattice can hardly be seen.",
+   "what_reality_shows": "At dusk the lattice of mast and jib stands out dark against the glow, with a few red and white lamps on it.",
+   "suggested_fix": "Show the lattice as a thin dark line against the bright band of sky and keep three to five lamps per crane.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_exterior_plenum"
+   ],
+   "checked": "Confirmed when enlarged 1.7 times; small in the frame, so low in the list."
+  },
+  {
+   "title": "The nearest office block has the least detail",
+   "frames": [
+    1
+   ],
+   "whats_wrong": "The building closest to us has a plain roof and seven identical pill shapes on it.",
+   "what_reality_shows": "Flat office roofs carry plant rooms, vents, cable trays and a parapet with a shadow line.",
+   "suggested_fix": "Give this one roof a plant room, two or three kinds of units, a cable tray and a parapet. Leave the window strips as they are; the real photo shows bright strips too.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_exterior_plenum"
+   ],
+   "checked": "Partly exaggerated: the roof is bare, the window strips are true to the photo."
+  },
+  {
+   "title": "Small things to tidy",
+   "frames": [
+    1,
+    48,
+    96,
+    130,
+    170
+   ],
+   "whats_wrong": "Fine scan lines near the horizon (y 195 to 225, only 2 to 6 brightness levels), a blank crescent-shaped wall, the gate canopy as a plain blue egg, repeated umbrellas, a far city of equally bright dots, few parked cars and scooters, loose parts on the roof like toy pieces.",
+   "what_reality_shows": "Lights in a real city differ in size, colour and brightness; car parks and scooter rows of a fab are full.",
+   "suggested_fix": "Dither the horizon band, vary the brightness and colour of the city lights, fill the parking rows, and give canopy and crescent wall one level of detail each.",
+   "severity": "polish",
+   "raised_by": [
+    "supervisor_exterior_plenum"
+   ],
+   "checked": "Seen while checking the stills; none of it hurts at normal speed."
+  }
+ ]
+}

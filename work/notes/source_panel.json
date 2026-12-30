@@ -1,0 +1,242 @@
+{
+ "keep": [
+  "Source 7-77: vessel, fins and mirror bowl, the nozzle and the dotted line of droplets.",
+  "Source 160-198 and 201-217: the droplet as a mirror ball, its flattening with the flash that stays behind, and the held breath before the main pulse, in picture and in sound."
+ ],
+ "rejected": [
+  "Trim about 36 frames from the vehicle passage (cleanroom 121-185): a matter of taste, and it would cost a passage that engineer, viewer and the cleanroom supervisor name as a strength.",
+  "The violet and turquoise and the fog at the pond are invented: the real lake photos show both. Only their shape and place are wrong, and that is listed.",
+  "Regrade the yellow hall towards lemon and lift it a third of a stop: measured against nine photos the hue is right. Only the missing blue and the dark ceiling are listed.",
+  "Drop the exposure arc because nothing would be visible during exposure: the brief asks for an arc that sweeps field by field, and three experts love it. Only its hard blinking is listed.",
+  "The rainbow on the wafer is too strong: real wafer photos are just as strong. Only the continuous neon bars are listed.",
+  "Ragged bubbles of the plasma are beautiful and should stay (viewer, motion): the photos show smooth shells without threads. The rhythm of the pulses stays.",
+  "The holes in the vehicle cover look random: the real vehicle has the same irregular pattern.",
+  "The middle levels of the wiring need long wires: the references show mostly short pieces with round ends there.",
+  "Glass is missing between the wires: the brief shows the city with the glass etched away, with thin films and haze.",
+  "The blue-grey metal at the bottom of the wiring is wrong: it is the cobalt skin and correct. Only a bridge is suggested, as polish.",
+  "The bare copper coils and the pocketed back of the mirror look unfinished: they are the best materials of the optics shot.",
+  "The fins are missing in the reflection of the hero droplet: they are visible in still 178.",
+  "The haze pops at wiring 69 to 70 (film 1102 to 1103): not visible there. The other three places are listed.",
+  "The office windows are flat bright strips: the real photo looks the same.",
+  "Light all the trees in the park: the brief wants almost black crowns. Only their outlines are listed.",
+  "Standing pictures, jumps and single-frame flashes at film 1-237, 332-556, 1005-1033 and 1538-1584: these are held stand-in pictures of the draft, not findings.",
+  "The fan deck itself, the way out of the cleanroom (film 530-560), the small droplet (film 697-715) and the flat disc (film 755-773): the director is already redoing them, so only the joins of the fan deck are listed.",
+  "Softness, grain and small smears that come only from the small size of the draft."
+ ],
+ "issues": [
+  {
+   "title": "The plasma looks like a supernova and the main pulse is a rerun",
+   "frames": [
+    94,
+    102,
+    106,
+    114,
+    128,
+    141,
+    220,
+    226,
+    234
+   ],
+   "whats_wrong": "The bursts are bubbles with torn threads in crimson and violet, like a space painting. The four small ones (94, 102, 114, 128) already show the same picture as the main one (220-233), so the climax comes as a repeat.",
+   "what_reality_shows": "Photos of laser plasma: a tiny white core and a smooth, slightly lopsided shell with a brighter soft rim, no threads. Colour goes from white over cyan-blue and lavender to magenta-pink. In live pictures of a tin source the core is tiny and all metal around it is washed in lavender.",
+   "suggested_fix": "A smooth soft shell with a rim of 8 to 15 % of its radius, colour by radius, no crimson, no threads. Make the small bursts plain soft blinks, at most three a second. Then one big shell that outgrows the frame in about 8 frames, at least twice as bright, and runs straight into the white.",
+   "severity": "ruins it",
+   "raised_by": [
+    "supervisor_cleanroom_source",
+    "engineer",
+    "editor",
+    "motion"
+   ],
+   "checked": "Confirmed in stills 106 and 226 against the photos, and in the film: small and main bursts show the same picture."
+  },
+  {
+   "title": "The end: the star shrinks behind a lilac card",
+   "frames": [
+    228,
+    230,
+    232,
+    233,
+    236,
+    237,
+    238,
+    239,
+    240
+   ],
+   "whats_wrong": "Instead of swallowing us, the star gets smaller, because the camera backs away by 3 to 8 % per frame. A ghost ring hangs upper right (230-238), a thin frame line shows (233-240), brightness jumps from 106 to 155 of 255 in one frame (236 to 237), and a flat lilac card slides over the star, with the mirror facets of the next shot shining through it.",
+   "what_reality_shows": "A flash overexposes from the middle outwards: the core grows until the whole picture is white.",
+   "suggested_fix": "Let the core itself grow to full white by 236-238 and stop backing away. No card, no ring, no line; any added veil at 4 % at most.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "motion",
+    "supervisor_cleanroom_source",
+    "editor",
+    "viewer"
+   ],
+   "checked": "Confirmed frame by frame, by brightness and by the camera data. The newer cut reaches real white, but the star still stays small behind a veil."
+  },
+  {
+   "title": "The hero droplet looks like a camera lens",
+   "frames": [
+    160,
+    178,
+    183
+   ],
+   "whats_wrong": "In still 178 the ball has a hard edge at x about 1380, one half is simply black, and two lamp dots at (1157,311) and (1253,778) read as lens reflections.",
+   "what_reality_shows": "A drop of liquid metal is a mirror ball: mostly dark, a band of lit vanes, a thin bright rim all the way round and one tiny glint.",
+   "suggested_fix": "A thin bright rim all round, the white area down by 1.5 to 2 stops, a slightly lighter background so that the dark side stands out, one tiny glint, and a slow wobble.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "viewer",
+    "supervisor_cleanroom_source",
+    "editor"
+   ],
+   "checked": "Confirmed at full size in still 178. The reflected fins are there; only edge, black half and lamp dots are wrong."
+  },
+  {
+   "title": "The plasma lights nothing around it",
+   "frames": [
+    57,
+    94,
+    106,
+    114,
+    128,
+    141,
+    218,
+    226,
+    231
+   ],
+   "whats_wrong": "While the bursts go off, fins, tube and bowl stay as they were. The light looks pasted on.",
+   "what_reality_shows": "Live pictures of a tin plasma: all metal nearby is washed in lavender (about #ae91b5 to #bc86af), with hard purple shadows.",
+   "suggested_fix": "Light fins and tube from the burst itself with that lavender, with hard shadows, in step with every pulse.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_cleanroom_source"
+   ],
+   "checked": "Confirmed in stills 106 and 226 and in the film."
+  },
+  {
+   "title": "The main pulse starts like a paper cut-out",
+   "frames": [
+    217,
+    218,
+    219,
+    220
+   ],
+   "whats_wrong": "The flat disc turns into a light shape with a hard outline from one frame to the next, like a sticker.",
+   "what_reality_shows": "The laser hits one side. The metal burns there first and the light eats its way through.",
+   "suggested_fix": "Let rim and threads of the disc on the bowl side burn first, then white from the middle outwards over about three frames, and only then the shell.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_cleanroom_source",
+    "motion"
+   ],
+   "checked": "Confirmed frame by frame."
+  },
+  {
+   "title": "Violet glow round the mirror image of the star",
+   "frames": [
+    6,
+    24,
+    50
+   ],
+   "whats_wrong": "The reflection in the bowl has a violet halo that is bigger than the one round the star itself and runs over the rim of the bowl.",
+   "what_reality_shows": "A reflection cannot be larger or brighter than its source, and glow in a mirror ends at the edge of the mirror.",
+   "suggested_fix": "Make the halo of the reflection smaller and weaker than that of the star and clip it at the rim.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_cleanroom_source",
+    "viewer"
+   ],
+   "checked": "Confirmed at full size in still 24."
+  },
+  {
+   "title": "Rings and spokes round the star",
+   "frames": [
+    74,
+    77,
+    98
+   ],
+   "whats_wrong": "The star has several concentric rings and radial spokes, like an effect from a kit.",
+   "what_reality_shows": "Live plasma pictures show one soft fall-off and at most one faint lens ring.",
+   "suggested_fix": "One soft fall-off and at most one very faint ring.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_cleanroom_source",
+    "viewer",
+    "engineer"
+   ],
+   "checked": "Confirmed at full size in still 77."
+  },
+  {
+   "title": "After the first hit the tin turns into a grey plastic pebble",
+   "frames": [
+    184,
+    188,
+    189,
+    190,
+    192,
+    198
+   ],
+   "whats_wrong": "The flattening drop loses its mirror look and becomes smooth grey with an airbrushed glow. Its reflection jumps between 188 and 190.",
+   "what_reality_shows": "The tin stays liquid metal while it spreads: mirror-like, with moving reflections and a thicker rim.",
+   "suggested_fix": "Keep the event and its timing, four experts love it. Keep the mirror material through the change and let the reflection slide without a jump.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_cleanroom_source",
+    "motion"
+   ],
+   "checked": "Confirmed in still 192 and frame by frame."
+  },
+  {
+   "title": "White squares on the fins, and the same flange all round",
+   "frames": [
+    3,
+    10,
+    12
+   ],
+   "whats_wrong": "Blank white squares lie on the fins, in still 10 at (2095-2316,680-1060), and the same flange is repeated round the circle.",
+   "what_reality_shows": "Light on fins follows their edges and curvature. Ports on a vessel differ: windows, pump flanges, blind covers, cables.",
+   "suggested_fix": "Replace the square light panels with soft long ones, and use at least four kinds of ports.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_cleanroom_source",
+    "motion"
+   ],
+   "checked": "Confirmed at full size in still 10."
+  },
+  {
+   "title": "The star does not grow while we dive at it",
+   "frames": [
+    101,
+    110,
+    120,
+    130,
+    139
+   ],
+   "whats_wrong": "The scale bar falls from 10 mm to 100 micrometres, but the core stays 10 to 40 pixels wide. The droplet we are to follow first drifts away from us.",
+   "what_reality_shows": "A hundredfold approach makes the plasma, about 1 mm wide, fill the frame.",
+   "suggested_fix": "Let the glow outgrow the frame and dim to a soft background while the droplet stays near the middle and grows steadily.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_cleanroom_source",
+    "motion"
+   ],
+   "checked": "Confirmed for the star; the drift of the droplet is only partly visible. Part of this passage (141-159) is already being redone."
+  },
+  {
+   "title": "Small things to tidy",
+   "frames": [
+    24,
+    50
+   ],
+   "whats_wrong": "A seam in the bowl at x about 1278 in still 24, and feathery marks on the right in still 50.",
+   "what_reality_shows": "The mirror is one ground piece without a seam.",
+   "suggested_fix": "Close the seam and take out the feathers.",
+   "severity": "polish",
+   "raised_by": [
+    "supervisor_cleanroom_source"
+   ],
+   "checked": "The seam is there but faint."
+  }
+ ]
+}

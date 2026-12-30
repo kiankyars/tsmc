@@ -1,0 +1,15 @@
+[project]
+name = "fab-film"
+version = "0.1.0"
+description = "One unbroken shot from the sky above a chip fab down to the atoms of a transistor"
+requires-python = "==3.13.*"
+dependencies = [
+    "bpy==5.2.6",
+    "numpy",
+    "scipy",
+    "pillow",
+    "numba",
+    "OpenEXR",
+    "opencolorio>=2.6.0",
+    "imageio-ffmpeg>=0.8.2",
+]

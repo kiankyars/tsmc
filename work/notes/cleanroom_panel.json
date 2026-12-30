@@ -1,0 +1,216 @@
+{
+ "keep": [
+  "Cleanroom 8-33 and 23-87: vehicles sweeping past, the floor from above and the first look down the hall.",
+  "Cleanroom 100-245: flying with the vehicle and the box on its three belts, including the irregular hole pattern in the vehicle cover, which the real vehicle has too. Do not shorten it."
+ ],
+ "rejected": [
+  "Trim about 36 frames from the vehicle passage (cleanroom 121-185): a matter of taste, and it would cost a passage that engineer, viewer and the cleanroom supervisor name as a strength.",
+  "The violet and turquoise and the fog at the pond are invented: the real lake photos show both. Only their shape and place are wrong, and that is listed.",
+  "Regrade the yellow hall towards lemon and lift it a third of a stop: measured against nine photos the hue is right. Only the missing blue and the dark ceiling are listed.",
+  "Drop the exposure arc because nothing would be visible during exposure: the brief asks for an arc that sweeps field by field, and three experts love it. Only its hard blinking is listed.",
+  "The rainbow on the wafer is too strong: real wafer photos are just as strong. Only the continuous neon bars are listed.",
+  "Ragged bubbles of the plasma are beautiful and should stay (viewer, motion): the photos show smooth shells without threads. The rhythm of the pulses stays.",
+  "The holes in the vehicle cover look random: the real vehicle has the same irregular pattern.",
+  "The middle levels of the wiring need long wires: the references show mostly short pieces with round ends there.",
+  "Glass is missing between the wires: the brief shows the city with the glass etched away, with thin films and haze.",
+  "The blue-grey metal at the bottom of the wiring is wrong: it is the cobalt skin and correct. Only a bridge is suggested, as polish.",
+  "The bare copper coils and the pocketed back of the mirror look unfinished: they are the best materials of the optics shot.",
+  "The fins are missing in the reflection of the hero droplet: they are visible in still 178.",
+  "The haze pops at wiring 69 to 70 (film 1102 to 1103): not visible there. The other three places are listed.",
+  "The office windows are flat bright strips: the real photo looks the same.",
+  "Light all the trees in the park: the brief wants almost black crowns. Only their outlines are listed.",
+  "Standing pictures, jumps and single-frame flashes at film 1-237, 332-556, 1005-1033 and 1538-1584: these are held stand-in pictures of the draft, not findings.",
+  "The fan deck itself, the way out of the cleanroom (film 530-560), the small droplet (film 697-715) and the flat disc (film 755-773): the director is already redoing them, so only the joins of the fan deck are listed.",
+  "Softness, grain and small smears that come only from the small size of the draft."
+ ],
+ "issues": [
+  {
+   "title": "Plaster people",
+   "frames": [
+    38,
+    62,
+    75,
+    84,
+    130
+   ],
+   "whats_wrong": "The people are smooth white dolls: no folds, arms fused to the body, no mask, no eyes. In still 130 one is a smear at (130,860).",
+   "what_reality_shows": "Cleanroom suits are loose cloth with many folds at hood, elbow and knee, worn with mask, glasses and gloves. The brief allows people only if they hold up at full size.",
+   "suggested_fix": "Take all of them out. An empty automated hall is believable and stronger, and nothing else has to change.",
+   "severity": "ruins it",
+   "raised_by": [
+    "viewer",
+    "engineer",
+    "supervisor_cleanroom_source"
+   ],
+   "checked": "Confirmed at full size in stills 62 and 75, and as a smear in 130."
+  },
+  {
+   "title": "Arrival: the room fades in over a grey card and hardly moves",
+   "frames": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    10,
+    14,
+    20
+   ],
+   "whats_wrong": "The hall is mixed over a grey card (brightness 201 to 153 from film 300 to 304) and then almost stands still: about .4 % of the view width per frame, right after a fan where the picture grew by 27 to 29 % per frame.",
+   "what_reality_shows": "Someone who falls out of a ceiling sees ceiling grid, lamps and rails shoot past the edges of the frame. A camera coming out of bright light first shows an overexposed hall and then settles.",
+   "suggested_fix": "Start two to three stops over and settle within 6 to 8 frames. Begin at 5 % per frame or more and brake over about 30 frames. Let ceiling grid and rails shoot past.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "motion",
+    "editor",
+    "supervisor_exterior_plenum",
+    "supervisor_cleanroom_source",
+    "viewer"
+   ],
+   "checked": "Confirmed by eye, by brightness and by the camera data. The newer cut has real white, but the standstill is the same."
+  },
+  {
+   "title": "Large bare surfaces",
+   "frames": [
+    51,
+    100,
+    130,
+    168,
+    190,
+    202
+   ],
+   "whats_wrong": "Whole tool fronts and tops are empty boxes: still 100 at (1940-2490,720-1080), still 130 at (1490-2560,370-1080), still 168 at (0-1190,800-960), and again in 190.",
+   "what_reality_shows": "Nine photos of real halls: fronts are divided about every metre by panel joints, doors, handles, labels, vents, screens and cables, and the tops are busy with pipes, boxes and lamps.",
+   "suggested_fix": "Panel joints about every metre, doors with handles and hinges, labels, vents, a cable or two, and busy tops, first on the tools that come closer than about 5 m to the camera.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_cleanroom_source",
+    "viewer"
+   ],
+   "checked": "Confirmed at full size in all four stills."
+  },
+  {
+   "title": "Ducts and pipe bundles are cut off flat under the ceiling",
+   "frames": [
+    152,
+    168,
+    190,
+    202
+   ],
+   "whats_wrong": "In still 168 pipes end flat below the ceiling, for example at (905,465) and (1035,505), and a pipe bend has a toothed outline at (980,695-775).",
+   "what_reality_shows": "Pipes go through the ceiling with a collar or sealing plate and are thinner and more varied than ours.",
+   "suggested_fix": "Take every pipe through the ceiling with a collar, use fewer fat pipes and more thin ones, and give the bend more segments.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_cleanroom_source",
+    "viewer",
+    "engineer"
+   ],
+   "checked": "Confirmed at full size in still 168."
+  },
+  {
+   "title": "The yellow is too pure and the ceiling is a brown lid",
+   "frames": [
+    100,
+    168,
+    190,
+    214,
+    235,
+    251
+   ],
+   "whats_wrong": "Blue is only .11 to .22 of red in stills 168, 190, 214 and 235. The ceiling is dark brown and shows neither filters nor lamps, so nothing explains the light.",
+   "what_reality_shows": "Nine photos of yellow rooms: green to red .72 to .89 (ours, .76 to .83, is right), blue to red .27 to .38. The ceilings are as bright as the tool fronts, and blue screens, red cabinets and signal lamps give contrast.",
+   "suggested_fix": "Keep the hue. Lift blue to about .28 to .30 of red, raise the ceiling by one stop with visible filter faces and grid, and add one or two blue screens and a few red signal lamps.",
+   "severity": "noticeable",
+   "raised_by": [
+    "editor",
+    "supervisor_cleanroom_source"
+   ],
+   "checked": "Confirmed by measurement. The two experts disagreed on the hue; the photos say it is right, so only blue and ceiling change."
+  },
+  {
+   "title": "Overexposed white pill shapes on the tools",
+   "frames": [
+    62,
+    100,
+    130,
+    235
+   ],
+   "whats_wrong": "White glowing pills without any detail: in still 235 at (430-515,965-1040) and (1810-1875,985-1030), nine of them in still 130.",
+   "what_reality_shows": "Status lamps are small, coloured and dim next to the room light. White light on tools comes from screens or windows with something to see in them.",
+   "suggested_fix": "Replace them with small coloured lamps or screens with a picture, or take them out.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_cleanroom_source"
+   ],
+   "checked": "Confirmed at full size in stills 130 and 235."
+  },
+  {
+   "title": "Nothing is sharp at the load ports",
+   "frames": [
+    225,
+    235,
+    246
+   ],
+   "whats_wrong": "At the place where the vehicle stops the ports are smeared double sideways and look like soft plastic.",
+   "what_reality_shows": "A load port is a flat painted front with a clear door seam, two latch keys, three pins, a row of small lamps and a label.",
+   "suggested_fix": "Slow the sideways drift here, put the focus on the port door, and add seam, latch keys, pins, lamps and label.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_cleanroom_source"
+   ],
+   "checked": "Confirmed in still 235."
+  },
+  {
+   "title": "Rail slot as a neon orange line, flat orange railings",
+   "frames": [
+    75,
+    100,
+    130,
+    168,
+    190,
+    202
+   ],
+   "whats_wrong": "The cable in the rail slot shines like an orange neon tube, and the railings are flat orange without shading.",
+   "what_reality_shows": "Photos show a black slot with a cable chain in it.",
+   "suggested_fix": "Keep the cable, the engineer likes it, but at about a third of its brightness and inside a black slot. Give the railings shading and joints.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_cleanroom_source"
+   ],
+   "checked": "Confirmed in stills 75 to 190."
+  },
+  {
+   "title": "Hard green rectangle on the wafer box",
+   "frames": [
+    184,
+    190,
+    202
+   ],
+   "whats_wrong": "A flat green rectangle with hard edges sits on the box, in still 190 at (1550-1612,420-545).",
+   "what_reality_shows": "An amber shell shows the wafer edges behind it as fine stripes; a tag is a small label with print and a rim.",
+   "suggested_fix": "Make it a small label with print, a rim and a slight sheen, or take it out.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_cleanroom_source"
+   ],
+   "checked": "Confirmed at full size in still 190."
+  },
+  {
+   "title": "Small things to tidy",
+   "frames": [
+    100,
+    130,
+    168
+   ],
+   "whats_wrong": "A marker lamp sits on top of a warning sticker, and cable pipes run across doors that are meant to open.",
+   "what_reality_shows": "Nothing is mounted across a hinged door or over a warning sticker.",
+   "suggested_fix": "Move both by a hand's width.",
+   "severity": "polish",
+   "raised_by": [
+    "supervisor_cleanroom_source"
+   ],
+   "checked": "Not checked further, polish only."
+  }
+ ]
+}

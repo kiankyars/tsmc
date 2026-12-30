@@ -1,0 +1,490 @@
+[
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   24,
+   48,
+   72,
+   96,
+   113,
+   130,
+   150,
+   170,
+   185,
+   200,
+   216
+  ],
+  "title": "Sky and ground come from two different times of evening",
+  "whats_wrong": "The sky is early dusk: pale grey-blue on top (about #7f88a0) with a broad orange band (#d39f82). Under it everything lit by that sky is one navy: front wall of fab 58 #233b5b, its side wall #223b5b, roof deck #1e2e43, penthouse roof #325580, office roof #214166, even the steam #3d5e89. White metal, concrete and water vapour all share hue 212-215 and saturation 0.55-0.70, whichever way they face; in 170 it rises to 0.76 (link roof #132f4f). Nothing facing the glow on the left picks up any peach. It reads as a daylight model with a blue filter over the lower two thirds.",
+  "suggested_fix": "Choose one time. Either light the ground only with the sky that is seen (no extra blue fill, no blue grade): skylit white walls near #5f7091, roofs lighter and warmer than walls, a peach edge on steam, ducts and parapets facing the glow. Or make the sky 15-20 minutes later: deep blue with only a thin orange line. If only the grade can change, bring the ground's saturation down to 0.30-0.35 and lift it by about half a stop, leaving lamp-lit areas alone.",
+  "evidence": "Colours measured in /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/exterior_001.png, exterior_130.png, exterior_170.png, exterior_200.png. Photograph https://static.hhh.com.tw/hcolumn/20261027123958_e6b905acd0044cbca217fec8f859e1c3.jpg (left half): the ground is this blue only because the whole sky is deep blue. /private/tmp/claude-501/s/198567252156/scratchpad/brief/ref_exterior.md pairs a sky like the film's (#8d9bb5 to #efe8e2) with walls #5f7091, and walls #1a344d only with a sky of #0365ae to #1b75bd."
+ },
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   217,
+   225,
+   232,
+   238
+  ],
+  "title": "The last roof picture looks painted, with dark worm-shaped shadows",
+  "whats_wrong": "In still 232 the lit concrete is a smooth watercolour with pink, green and blue clouds and no fine texture. On it lie dark shapes attached to nothing: an S-shaped smear (x 540-660, y 480-500), a wedge beside a blue bow-tie patch (x 815-900, y 490-550), a forked twig (x 650-790, y 765-900), a stick (x 800-870, y 1030-1070). The hatch is a square box whose shadow has round corners, its left edge is wavy, and it has no lid edge, hinge or handle. A pale blue ring without thickness lies on the deck at the bottom edge (x 1425-1665, y 1035-1080). This fills the frame for 22 frames.",
+  "suggested_fix": "Render this stretch with more samples and much weaker noise removal; the worms look like the remains of duct-support shadows. Give the duct supports visible feet and straight shadows. Add fine surface: grit of a few millimetres, lap seams, dirt runs, rust spots. Give the hatch a folded lid edge, hinges, a handle and a thin contact shadow, with a square shadow. Remove the blue ring or make it a real hose with thickness.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/exterior_232.png; crops z232_worm1.png, z232_worm2.png, z232_hatch.png, z232_arc.png in /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/. The day aerial https://cdn2.ettoday.net/images/7534/7534390.jpg (my enlargement ref_roof2.png, same folder) shows warm grey concrete with rust runs, patches, straight joints and straight post shadows."
+ },
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   24,
+   26,
+   48,
+   72,
+   74,
+   96,
+   113,
+   130,
+   150
+  ],
+  "title": "Pond mist is airbrushed and changes colour from picture to picture",
+  "whats_wrong": "In 001 the mist is a pale smooth rim, in 048 saturated cyan and violet cotton, in 096 pale again with dark horizontal teeth, in 130 a comb of straight horizontal feathers up to 150 px long on both banks, instead of curling in from the edge. Once the shot moves this will pulse within two seconds. The light ring is an unbroken neon hairline 1-2 px wide, and the grass just outside it stays black.",
+  "suggested_fix": "Build the ring from short lamps with low dark posts between them and let it light a 2-4 m strip of grass outside in teal to violet. Make the mist opaque rolling lobes 1-2 m high that spill inward from the edge, violet only next to the lamps, grey-blue further in, warm grey in front of the canopy. Lock its shape and colour over all frames, with a drift of 0.2-0.5 m/s.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/lake_norm.png (three stills side by side), bl_lake.png (draft frames 1-112), z130_mist_left.png, z130_mist_right.png in the same folder. Photograph https://static.hhh.com.tw/hcolumn/20261027123958_e6b905acd0044cbca217fec8f859e1c3.jpg (right half): thick rolling billows, warm grey-mauve in front of the lit canopy, hiding part of the reflections; the ring is a chain of short lit fields between low dark posts, and it lights the ground outside it. ref_exterior.md asks for slow colour changes of 10-30 s."
+ },
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   24,
+   48,
+   72,
+   96,
+   113,
+   130
+  ],
+  "title": "The boulevard is an unhazed white and red wedge that stops in mid-air",
+  "whats_wrong": "The far road runs ruler-straight, bumper to bumper, and ends in a cut-off tip on brown haze above the city: (1533,215) in 001, (1530,214) in 048, (1518,195) in 096. At y 240-260 its lamps still reach 252-254 of 255 while city lights at the same height reach only about 150-160, so the road floats in front of the haze. A second white street right of it (001: x 1497-1535, y 268-358) is three loose bars behind houses and ends in a dark field.",
+  "suggested_fix": "Put lamps, headlights and road surface through the same distance haze as the city. Thin the traffic beyond 1 km to gaps like those near the camera, and break the line with crossings and tree crowns. Let the road bend or vanish behind buildings at 3-5 km so no tip is visible. Connect the second street to a lit crossing or remove it.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/z001_road_tip.png, z048_road_tip.png, z096_road_tip.png. The comparison is inside the same still: the city lights beside the road are hazed, the road is not. No photograph of a distant road opened."
+ },
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   48,
+   96,
+   113,
+   130,
+   150,
+   170,
+   185
+  ],
+  "title": "The barcode walls are one stamp repeated on every fab",
+  "whats_wrong": "On fabs 58, 55 and 53 the same motif returns at a fixed distance in every band: about 8 black bars, then 7-8 grey bars, then blank wall. The lower ends are ragged like a bar chart (170 at x 1255-1400, y 420-535 and x 690-870, y 555-670), and the bars float with blank wall around them. Around number sign 55 they are cut into stubs (001 at x 2250-2285, y 914-960). A thick black ledge divides the storeys; on the west wall of fab 55 it looks like a plank leaning on the building and stops short of the corner (001 at x 1702-1735, y 783-922; 096 at x 1773-1841, y 859-1062).",
+  "suggested_fix": "Draw each wall by hand as panels: two stripe widths (about 1:2), four tones, every group filling its band and cut level at the joint, 5 to 14 stripes per group, grey groups touching black ones, one or two large blank fields per wall, no two walls alike. Replace the black ledge by a thin joint. Put the number sign on a blank field.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/z170_wall.png, z001_f58.png, z001_f55.png, z001_f53.png, z096_plank.png. The day aerial https://cdn2.ettoday.net/images/7534/7534390.jpg (enlarged in ref_wall.png, same folder) shows stripes in two widths and about four tones (pale, mid grey, charcoal, brownish), filling each band from joint to joint, cut level, in groups of different size with one large blank field, and only a thin joint between bands."
+ },
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   151,
+   170,
+   185,
+   186,
+   200,
+   216
+  ],
+  "title": "Pipe bundles on the roof stop in mid-air",
+  "whats_wrong": "In 200 the pipes between the big ducts end at staggered lengths with blunt, lamp-lit cut ends and nothing after them: x 880-1010, y 590-750; x 1190-1350, y 480-660; x 1480-1625, y 430-550. Their little black posts stand beside the ends, not under them. All four big ducts have the same diameter to the last metre and end in the same blank flat cap in one row.",
+  "suggested_fix": "End every rack on one transverse steel frame with posts and base plates. Let the small pipes turn down through the roof with elbows and collars or join a cross pipe. Step the big ducts down in diameter with cone pieces, end them at different lengths, and give the caps a bolted flange, a drain and a label.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/exterior_200.png; crops z200_pipes.png, z200_pipes2.png in /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/. The day aerial https://cdn2.ettoday.net/images/7534/7534390.jpg (enlarged in ref_ducts.png and ref_roof2.png): a whole pipe rack ends in one line on a light steel end frame with posts, the ducts shrink in steps towards the end and are tied by small U-bends, and other ducts turn down through a hood into the roof."
+ },
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   24,
+   48,
+   96,
+   113,
+   130,
+   150,
+   170,
+   185
+  ],
+  "title": "Trees and shrubs are black blots",
+  "whats_wrong": "In 170 the shrubs stand on bright lamp-lit lawn and are still black ovals without a lit leaf (x 1480-1600, y 550-600; x 1640-1950, y 480-560). In 130 the planting inside the crescent is a scatter of black squiggles on green. In 001 the woods (x 0-450, y 690-880 and x 310-900, y 450-560) are flat black-brown felt without crowns, gaps or edge trees against the lighter ground.",
+  "suggested_fix": "Lighten the leaf colour and let light pass through leaves. Make sure the street lamps and the crescent light the shrubs as they light the grass around them. Give crown tops the sky's grey-blue, two to three times brighter than the gaps. Mix crown sizes and heights and add gaps and single trees at the edges of the woods.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/z170_wall.png, z130_mist_right.png, z001_leftwood.png. The day aerial https://cdn2.ettoday.net/images/7534/7534390.jpg and the satellite view (livingatlas.arcgis.com) show single crowns of different size with a lit and a shaded side. /private/tmp/claude-501/s/198567252156/scratchpad/brief/exterior.md: at this hour trees must keep detail."
+ },
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   24,
+   48,
+   72,
+   96,
+   113,
+   130,
+   150
+  ],
+  "title": "Cranes are strings of dots",
+  "whats_wrong": "All four cranes on the building site are chains of evenly spaced white dots with a red one here and there; the steel lattice is hardly there. The left one (001 at x 785-820, y 443-577; 096 at x 704-741, y 453-589) is only dots in a curve in front of the dark wood. They look like fairy lights hanging from the sky.",
+  "suggested_fix": "Remove the white lamps from all booms. Keep one red lamp at each boom tip and at most one at mid height. Make the lattice thick and pale enough to catch the sky so it reads as a grey line against wood and city. Add boom cables, a hook block and the cab. Keep the white work lights on the building's floors.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/z001_site.png, z096_site.png. /private/tmp/claude-501/s/198567252156/scratchpad/brief/ref_exterior.md describes lattice-boom crawler cranes and puts the strings of small white work lights on the floors of the steel frame, not on the cranes; corrections.md allows red lamps on cranes. No crane photograph opened."
+ },
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   24,
+   26,
+   48,
+   72,
+   74,
+   96,
+   113,
+   130,
+   150
+  ],
+  "title": "Pond reflections are blurred grey bars that come and go",
+  "whats_wrong": "In 001 the brightly lit office is mirrored as three rows of out-of-focus grey bars (about x 1225-1420, y 800-850) although the office itself is sharp. In 048 they are a brown smudge, in 096 one row of two pale bars, in 130 nothing. The lit canopy and the ring leave almost no streaks, and the water is a flat dark area without ripples, so it looks like a hole with a picture fading in and out.",
+  "suggested_fix": "Make the water nearly a mirror with small ripples (a few centimetres long) in drifting patches: crisp office bands broken into short dashes and stretched towards the camera, warm streaks below the canopy, a thin line of colour below the ring. The mirror image must follow from the camera position in every frame, with no jumps between 1 and 150.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/lake_norm.png, bl_lake.png, z001_lake.png. Photograph https://static.hhh.com.tw/hcolumn/20261027123958_e6b905acd0044cbca217fec8f859e1c3.jpg: in both halves the office floors stand in the water as crisp horizontal bands, and the warm canopy lights as short bright dashes."
+ },
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "viewer",
+  "frames_in_the_shot": [
+   1,
+   48,
+   96,
+   121,
+   133,
+   145
+  ],
+  "title": "The round pond is not water",
+  "whats_wrong": "A milky band with ragged teeth hugs the rim, teal on the left and lavender on the right, with a neon line around it, while the middle is dead navy. It reads as frost on a window, an airbrush smear or a science-fiction portal. The warm lit colonnade right beside it does not show in the water at all. It sits in the lower middle of the first and the last picture of the film.",
+  "suggested_fix": "Make the fog thin and uneven, lying low and spilling over the edge stones in two or three places instead of all round. Break the neon line into small lamps, each with its own streak in the water. Put stretched, trembling warm streaks of the colonnade and the window bands on the surface, with a few patches of fine ripple.",
+  "evidence": "Looked at /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/exterior_130.png, crops /private/tmp/claude-501/s/198567252156/scratchpad/panel/viewer/t_130pond.png, /private/tmp/claude-501/s/198567252156/scratchpad/panel/viewer/t_096b.png and /private/tmp/claude-501/s/198567252156/scratchpad/panel/viewer/x130_pond.png. /private/tmp/claude-501/s/198567252156/scratchpad/brief/ref_exterior.md lines 111, 114, 168 and 181 describe the real lake: near mirror with fine ripples, stones at the edge, thin low fog spilling over them, stretched vertical streaks of the warm podium and window bands. I could not open the linked photographs (the browser's tab limit was reached), so this rests on the written description."
+ },
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "viewer",
+  "frames_in_the_shot": [
+   193,
+   200,
+   205
+  ],
+  "title": "Big roof ducts and pipe bundles simply stop in mid-roof",
+  "whats_wrong": "Four huge ducts end as closed cans on open concrete (exterior_200: about x 808 y 816, x 1112 y 616, x 1408 y 536, x 1693 y 451). The white, blue and yellow pipes between them stop in mid-air like cut straws (about x 1008 y 720, x 1320 y 616, x 1592 y 520). The warm patch of light at x 850-1105, y 785-975 has a sharp curved edge like a cut-out. This is the last thing I see before I dive into the building.",
+  "suggested_fix": "Let each duct step down in diameter and turn down through an elbow into the roof or a plant box. End the pipes in bends, valves or a cross header at the last rack post. Give the warm patch a soft falloff.",
+  "evidence": "Looked at /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/exterior_200.png, /private/tmp/claude-501/s/198567252156/scratchpad/panel/viewer/g_e200.png and /private/tmp/claude-501/s/198567252156/scratchpad/panel/viewer/t_200a.png. The real aerial crops /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/ref_ducts.png and /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/ref_roof2.png show ducts that get thinner in steps, turn down through an elbow into the roof, and pipes that end at rack posts."
+ },
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "editor",
+  "frames_in_the_shot": [
+   1,
+   48,
+   96,
+   130
+  ],
+  "title": "The round pond looks like a petri dish",
+  "whats_wrong": "In the middle of the opening picture lies a dark disc with a frayed whitish rim and a turquoise and violet edge. It reads as a lens, or a dish with something growing at its rim, not as water under a bright evening sky. It grows until about 140, so everybody looks at it.",
+  "suggested_fix": "Let the pond mirror the sky and the lit ring: calm water in the same blue as the lake, with the warm light of the ring as one soft broken reflection. Remove the frayed light band under the surface. At most a thin warm line at the edge, no turquoise and no violet.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/editor/pond.png and pond130.png (crops from stills exterior_001.png and exterior_130.png). The lake at the left of the same still shows it right: smooth, sky blue and about twice as bright (.16/.22/.32 against .08/.14/.21)."
+ },
+ {
+  "severity": "clearly fake or wrong",
+  "found_by": "engineer",
+  "frames_in_the_shot": [
+   170,
+   185,
+   200,
+   215
+  ],
+  "title": "Roof pipes sawn off in mid-air, big ducts end as blank drums",
+  "whats_wrong": "In the middle of the dive all three pipe racks simply stop. In the full-size still of frame 200 the pipes are cut off in the air at about (940-1040, 690-760), (1230-1340, 540-660) and (1560-1620, 490-560), while the cable trays and posts run on a few metres to nowhere. No elbow, no cap, no drop into the roof. The four big silver ducts also end all on one line as flat blank drums. Pipes that lead nowhere are the first thing a facilities engineer sees.",
+  "suggested_fix": "Give every pipe an end: an elbow down through a small roof curb, or a turn onto the pipe rack that already runs along the parapet. End trays and posts together with the pipes. Stagger the ends of the four big ducts and finish each with a reducer and an elbow into the roof, or join them with one cross duct.",
+  "evidence": "Looked at /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/exterior_200.png and exterior_170.png in the same folder, crops /private/tmp/claude-501/s/198567252156/scratchpad/panel/engineer/e200_racks1.png and e200_racks2.png. Reference /private/tmp/claude-501/s/198567252156/scratchpad/brief/ref_exterior.md line 33 (duct spine runs the full width of the roof, pipe-rack ring inside the parapet) and line 37 (ducts with pipe racks between); /private/tmp/claude-501/s/198567252156/scratchpad/brief/exterior.md line 7 (ducts on racks 'with elbows and flanges')."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   48,
+   96,
+   113,
+   130,
+   150,
+   170,
+   185
+  ],
+  "title": "Steam is a smooth blue smudge with spikes on top",
+  "whats_wrong": "The plumes have no rolling lobes and are as thin at the stack as higher up. The left one has a row of upright spikes along its upper edge, like torn cotton wool (001 at x 1255-1385, y 490-585, and the same place in 048 and 096). In 170 (x 0-330, y 0-270) headlights shine through the cloud as sharp white, red and green confetti instead of soft glows. The fan stacks below look like closed blue tablets, with no dark throat, rim or fan.",
+  "suggested_fix": "Make the cloud densest right at the stack, nearly opaque and lit from below by the deck lamps, with cauliflower lobes of 1-3 m that grow and tear apart within about 50 m. Remove the upright spikes. Lights behind it must blur and fade with thickness. Show each stack as an open ring with a dark throat and fan blades.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/cmp_steam.png, cmp_steam2.png, z170_confetti.png. /private/tmp/claude-501/s/198567252156/scratchpad/brief/ref_exterior.md: straight up for one or two stack widths, soft rolling lobes of 1-3 m that grow as they rise, gone within 15-50 m. No photograph of a plume opened."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   24,
+   48,
+   72,
+   96,
+   113,
+   130,
+   150
+  ],
+  "title": "Office windows are flat paper strips",
+  "whats_wrong": "The lit floors of the curved office are even off-white strips (210-236 of 255) without ceiling lamps, columns, desks or depth; at the terraces the strips have torn black bites out of the lower edge. The dark end tower carries seven identical glowing pills that read as dice dots (001 at x 1180-1222, y 682-737). The terrace umbrellas are identical blank white discs without tables.",
+  "suggested_fix": "Take the windows down by 1 to 1.5 stops. Behind the glass show rows of ceiling lamps seen from above, columns every 8-9 m, some lowered blinds and 20-30 percent dark rooms. Replace the black bites by a real terrace railing and planting. Change the seven pills to four narrow slots of different height. Give the umbrellas ribs, shade and tables.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/cmp_office.png, z130_office.png, z130_terrace.png. Photograph https://static.hhh.com.tw/hcolumn/20261027123958_e6b905acd0044cbca217fec8f859e1c3.jpg (left half): the floors are bands with columns and darker rooms visible. /private/tmp/claude-501/s/198567252156/scratchpad/brief/ref_exterior.md: lit windows #bcbcaa to #c9cac5, end wall with four staggered slot windows."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   96,
+   130,
+   151,
+   170,
+   186,
+   200,
+   216,
+   217,
+   232,
+   238
+  ],
+  "title": "Salmon and white lamp pools mixed at random",
+  "whats_wrong": "The same type of lamp gives different colours. In 200 the left pool (x 800-1110, y 620-990) is pinkish brown, #8e7872, with a hard scalloped edge like torn paper, while the lamp at (2150,250) gives neutral #929596. In 232 the left pool is peach (#b38f71 at (874,288)) next to blue deck and a white pool on the right. On the campus roads single orange pools sit between neutral ones (096 at (935,986), (1687,855), (1706,995)). Peach against navy looks like a film poster, not a work site.",
+  "suggested_fix": "Use one lamp type on roofs and campus roads, about 4000-4500 K, with small differences in brightness only. Keep amber for the distant city. Soften the pool edge by giving the lamps real size, and let pipe shadows follow the pipes.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/exterior_200.png, exterior_232.png, exterior_096.png; crops z096_cars.png, z096_eastroad.png in /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/. /private/tmp/claude-501/s/198567252156/scratchpad/brief/corrections.md: neutral white 4000-5000 K near the campus, a few amber lamps only far away."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   24,
+   48,
+   72,
+   96,
+   113,
+   130,
+   150
+  ],
+  "title": "The crescent's wall is a blank cardboard band",
+  "whats_wrong": "The outer and inner faces of the crescent are one evenly lit beige surface with thin posts in front: the outside at the lower right of the pond in 001 (about x 1350-1560, y 880-960), the inside behind the pond in 130. No rooms, glass, beams, planting or shadow behind it, so the brightest object in the middle of the frame looks like a paper model with a lamp in it.",
+  "suggested_fix": "Open the wall into a colonnade: columns every 6-8 m, slanted beams with a warm light line under each, dark road and parked minibus below, glazed rooms set back 5-8 m with brighter and darker sections, hedge in front. Let light fall out in pools between the columns instead of an even band.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/z001_lake.png, z130_mist_right.png. Photograph https://static.hhh.com.tw/hcolumn/20261027123958_e6b905acd0044cbca217fec8f859e1c3.jpg (right half): an open colonnade with round columns, slanted V-shaped beams each with a warm light line, glazed rooms with depth behind, and planting in front."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   24,
+   48,
+   72,
+   96,
+   113,
+   130,
+   150
+  ],
+  "title": "Campus of clones",
+  "whats_wrong": "One group of cream scrubber vessels, with the same two lamps at its foot, is used about 25 times; roofs 58 and 55 alone carry some 14 of them in straight rows. Every roof has the same pair of long pale penthouses. The two fabs behind the building site and the two behind the office are twins in the same direction and height. The eye finds the pattern within a second.",
+  "suggested_fix": "Make five or six different groups (4 to 8 vessels, one or two rows, some with stairs and rusty frames, some half built, some unlit) and mirror or turn them. Leave empty bays. Give each roof its own penthouse lengths and duct routes. Change height, parapet and wall pattern of one fab in each twin pair.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/exterior_001.png; crops e001_r2c0.png, e001_r2c3.png in /private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/. The day aerial https://cdn2.ettoday.net/images/7534/7534390.jpg: groups of different size stand in rust-brown steel frames, with ducts of several diameters, single stacks in yellow-brown frames and large empty stretches of roof."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   24,
+   48,
+   72
+  ],
+  "title": "The nearest building has the least detail",
+  "whats_wrong": "The glass office cut by the bottom edge (001 at x 965-1430, y 935-1080) is the largest and closest object, yet its roof is a plain navy plate with one dark block, seven tiny identical boxes and two solar mats without frames. Its walls are bare navy with the same off-white strips. It makes everything behind it look like a model.",
+  "suggested_fix": "Add a raised rack for the panels with shadow below, parapet with coping, cooling units with pipes, lift house, walkway slabs, a roof garden and window-cleaning rails. Divide the facade into panes with mullions and slightly different reflections of the sky.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/z001_glassoffice.png, e048_r2c1.png. The day aerial https://cdn2.ettoday.net/images/7534/7534390.jpg: the same kind of office has solar panels on a raised rack, parapets, planted terraces, equipment boxes and rows of window mullions."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   48,
+   96,
+   113,
+   130,
+   150,
+   186,
+   200,
+   216
+  ],
+  "title": "Bright blue pipes glow along the roof edges",
+  "whats_wrong": "A saturated blue double line runs along nearly every parapet, for example fab 58 in 001 from (107,873) to (543,908) and the fab at the lower right from (1787,945) to (2320,985). It has saturation 0.90 (#082c58) beside a wall of 0.61 (#29466a), so it looks like a selection outline in a 3D program. In 200 bright blue pipes run between the ducts as well.",
+  "suggested_fix": "Make the parapet pipes galvanised or off-white, on small supports with a joint every few metres. Keep at most one or two pipes in muted blue among many grey ones on the main roof.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/z001_f58.png, z001_f55.png, e096_r2c0.png, still exterior_200.png. The day aerial https://cdn2.ettoday.net/images/7534/7534390.jpg shows only grey galvanised pipes and ducts along the roof edges."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   24,
+   48,
+   72,
+   96,
+   113,
+   130,
+   150
+  ],
+  "title": "The gate canopy is a blue egg",
+  "whats_wrong": "At the main crossing the gate roof is a plain blue ellipse, #507098 in 001 (x 1095-1128, y 722-742) and #446c9c in 130 (x 737-795, y 742-800), without ribs, thickness, lamps or shadow, on a white blob. It stands beside the brightest crossing of the picture, exactly where the eye follows the road.",
+  "suggested_fix": "Give it a visible edge 40-60 cm thick, white ribs or panel joints, a lit underside that throws a pool on the road, columns, barriers, two booths and a contact shadow. Its top should be the light grey of the other white roofs.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/z096_cross.png, still /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/exterior_130.png. No photograph of the gate opened; judged on the still, where cars and lane marks next to it carry far more detail."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   24,
+   48,
+   72,
+   96,
+   113
+  ],
+  "title": "The city is navy boxes sprinkled with equal dots",
+  "whats_wrong": "In the middle distance the buildings are blue-grey blocks with dots of the same size and nearly the same colour scattered over walls and roofs alike; hardly any windows lie in rows, no floor or stairwell is lit as a line, there are no signs, shops or coloured lamps, and only few streets draw lines (001 at x 1500-2100, y 250-360). At full size it looks like glitter.",
+  "suggested_fix": "Put the lights into window grids with whole lit floors and vertical stairwell strips, and leave roofs dark apart from a few lamps. Vary brightness by a factor of ten, add some coloured signs at street level and amber street lamps in lines that form a street grid, and leave dark gaps for parks and fields.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/z001_road_tip.png (right half), z001_horizon_bands.png. No night city photograph opened; judged on the still."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   24,
+   48,
+   72,
+   96,
+   113
+  ],
+  "title": "The horizon is a stack of scan lines",
+  "whats_wrong": "Where land meets sky (001 at about y 195-225) there are four to six thin horizontal light and dark stripes across the whole width, straight as a ruler. They look like banding or a bad video signal, and there is no clear horizon or skyline behind them.",
+  "suggested_fix": "Replace the stripes by one soft haze gradient that swallows the ground, with one or two broken, slightly uneven mist layers of different length. Let faint distant buildings and the hills on the right stand on one readable, very soft horizon.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/hz_plain.png (three places along the horizon of still 001), z001_horizon_bands.png. No horizon photograph opened; judged on the still, where the haze layers further down on the left look natural."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   1,
+   48,
+   96,
+   113,
+   130,
+   150,
+   170,
+   185
+  ],
+  "title": "The campus has almost no parked cars or scooters",
+  "whats_wrong": "The boulevard is packed, but inside the fence there are only a handful of vehicles: no parked cars or scooters between the fabs, none visible at the car park with solar roofs left of the boulevard (001 at x 770-1060, y 655-715), one service road beside fab 55 completely empty and unlit. Without these known sizes the 40 m walls read as small boxes.",
+  "suggested_fix": "Add rows of parked cars in the courtyards and under the solar roofs (bonnets showing at the edges), blocks of parked scooters near the entrances, two or three moving cars and a minibus on the ring road, lit doors with stairs at the foot of each wall, and lamps along the empty road.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/z001_eastroad.png, z096_eastroad.png, stills exterior_001.png and exterior_130.png. /private/tmp/claude-501/s/198567252156/scratchpad/brief/exterior.md asks for doors, stairs, railings, parked cars and scooters everywhere; ref_exterior.md describes a car-filled courtyard between two blocks."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "viewer",
+  "frames_in_the_shot": [
+   1,
+   25,
+   49,
+   73,
+   97,
+   109
+  ],
+  "title": "The highway ends as a white spear on the horizon",
+  "whats_wrong": "The road runs ruler-straight to the horizon and closes into a needle point (exterior_001: about x 1530, y 215). Its headlights stay a solid white line almost to the tip, while the haze dims the city beside it. In the far band of the picture (y 205-330) more than a third of all very bright pixels sit in this one strip 180 pixels wide. It is the first thing I look at, and it points away from the factory.",
+  "suggested_fix": "Let the lamps get dimmer, redder and sparser with distance like the city lights, break the line with gaps and a slight bend, and let it dissolve in the haze well before the horizon.",
+  "evidence": "Looked at exterior_001.png, exterior_048.png and exterior_096.png in /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/, crops /private/tmp/claude-501/s/198567252156/scratchpad/panel/viewer/q_tip.png and /private/tmp/claude-501/s/198567252156/scratchpad/panel/viewer/q_tip96.png. The city left and right of it in the same picture fades properly."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "viewer",
+  "frames_in_the_shot": [
+   157,
+   169,
+   170,
+   181
+  ],
+  "title": "The dive over the campus has no subject",
+  "whats_wrong": "In exterior_170 the whole lower left is the back of an unlit curved roof. The park at the right is a black hole with shapeless tree blobs and lamps as short white scratches. The only interesting thing, the lit ducts and pipes, is cut off at the top edge. I do not know where I am flying to.",
+  "suggested_fix": "Aim the dive at the lit ducts or a steam plume so that the goal grows in the middle of the picture. Lift the lawn by about one stop, light the tree crowns next to the lamps, and move the curved roof out of the picture or light its edge.",
+  "evidence": "Looked at /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/exterior_170.png, /private/tmp/claude-501/s/198567252156/scratchpad/panel/viewer/q_170.png and crop /private/tmp/claude-501/s/198567252156/scratchpad/panel/viewer/v_e170tr.png. /private/tmp/claude-501/s/198567252156/scratchpad/brief/exterior_notes.md asks that dark tree crowns still show silhouette and structure against the ground."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "editor",
+  "frames_in_the_shot": [
+   1,
+   96,
+   130,
+   140,
+   170,
+   232
+  ],
+  "title": "The wrong building is the star",
+  "whats_wrong": "The brightest and warmest shape is the ring building with the pond, and it grows near the centre until about 140, so the eye expects to land there. Then the camera flies over it to a plain dark facade (170). Nothing has announced the roof we actually fall into.",
+  "suggested_fix": "Dim the ring by 1 to 1.5 stops. Light the open roof hatch of the target building from frame 1 as one small warm point on a dark roof that never leaves the frame, so that the whole dive has an aim. At 232 it is the hatch we fall into.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/editor/st_ext.png; stills exterior_096.png, exterior_130.png, exterior_170.png and exterior_232.png in /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/."
+ },
+ {
+  "severity": "noticeable",
+  "found_by": "engineer",
+  "frames_in_the_shot": [
+   1,
+   48,
+   96,
+   130
+  ],
+  "title": "Scrubber groups on the two near roofs stand alone",
+  "whats_wrong": "On fabs 58 and 55, the biggest roofs in the first half of the shot, the big silver ducts run straight past the scrubber groups without one branch to them. The groups stand on bare deck like salt shakers on a table, only a tiny elbow at one end goes into the roof. Between them lie a few evenly scattered white boxes. The roof the camera dives to has the right connections, so the difference shows.",
+  "suggested_fix": "Copy the connection from the dive roof: one cross duct about 1-1.75 m thick from the manifold of each group to the nearest big duct. Move the scattered boxes to one edge or drop them.",
+  "evidence": "Looked at /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/exterior_001.png and exterior_096.png in the same folder, crops /private/tmp/claude-501/s/198567252156/scratchpad/panel/engineer/e1_roof58.png and e1_roof55.png; for comparison exterior_200.png, where the left duct does feed its group. Reference /private/tmp/claude-501/s/198567252156/scratchpad/brief/ref_exterior.md lines 33 and 37, and line 130 ('evenly scattered random boxes' are wrong)."
+ },
+ {
+  "severity": "polish",
+  "found_by": "supervisor_exterior_plenum",
+  "frames_in_the_shot": [
+   217,
+   225,
+   232,
+   238
+  ],
+  "title": "Clutter on the roof deck reads as toy pieces",
+  "whats_wrong": "In 232 a row of pale paving squares is mixed with plain dark brown ones like chocolate (x 1170-1490, y 190-335 and x 1600-1830, y 440-930). A bright blue slab with round corners (x 1120-1185, y 45-110) and a brown square in a black frame (x 1165-1285, y 10-110) have no handle, lid, tools or thickness. Most pieces have no contact shadow and seem to be stuck on.",
+  "suggested_fix": "Make the paving one material with two or three broken or shifted slabs instead of brown ones. Turn the blue slab into a toolbox with lid, latches and handle, and the framed square into an open roof hole with a visible depth and tools beside it. Give every piece 3-10 cm of thickness and a contact shadow.",
+  "evidence": "/private/tmp/claude-501/s/198567252156/scratchpad/panel/supervisor_exterior_plenum/z232_hatch.png, still /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/stills/exterior_232.png. The day aerial https://cdn2.ettoday.net/images/7534/7534390.jpg (ref_roof2.png in the panel folder): the cones there surround a recognisable work spot with machine, rust-red formwork and sheets."
+ }
+]

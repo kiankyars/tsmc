@@ -1,0 +1,65 @@
+{
+ "keep": [
+  "Source 160-198 and 201-217: the droplet as a mirror ball, its flattening with the flash that stays behind, and the held breath before the main pulse, in picture and in sound."
+ ],
+ "rejected": [
+  "Trim about 36 frames from the vehicle passage (cleanroom 121-185): a matter of taste, and it would cost a passage that engineer, viewer and the cleanroom supervisor name as a strength.",
+  "The violet and turquoise and the fog at the pond are invented: the real lake photos show both. Only their shape and place are wrong, and that is listed.",
+  "Regrade the yellow hall towards lemon and lift it a third of a stop: measured against nine photos the hue is right. Only the missing blue and the dark ceiling are listed.",
+  "Drop the exposure arc because nothing would be visible during exposure: the brief asks for an arc that sweeps field by field, and three experts love it. Only its hard blinking is listed.",
+  "The rainbow on the wafer is too strong: real wafer photos are just as strong. Only the continuous neon bars are listed.",
+  "Ragged bubbles of the plasma are beautiful and should stay (viewer, motion): the photos show smooth shells without threads. The rhythm of the pulses stays.",
+  "The holes in the vehicle cover look random: the real vehicle has the same irregular pattern.",
+  "The middle levels of the wiring need long wires: the references show mostly short pieces with round ends there.",
+  "Glass is missing between the wires: the brief shows the city with the glass etched away, with thin films and haze.",
+  "The blue-grey metal at the bottom of the wiring is wrong: it is the cobalt skin and correct. Only a bridge is suggested, as polish.",
+  "The bare copper coils and the pocketed back of the mirror look unfinished: they are the best materials of the optics shot.",
+  "The fins are missing in the reflection of the hero droplet: they are visible in still 178.",
+  "The haze pops at wiring 69 to 70 (film 1102 to 1103): not visible there. The other three places are listed.",
+  "The office windows are flat bright strips: the real photo looks the same.",
+  "Light all the trees in the park: the brief wants almost black crowns. Only their outlines are listed.",
+  "Standing pictures, jumps and single-frame flashes at film 1-237, 332-556, 1005-1033 and 1538-1584: these are held stand-in pictures of the draft, not findings.",
+  "The fan deck itself, the way out of the cleanroom (film 530-560), the small droplet (film 697-715) and the flat disc (film 755-773): the director is already redoing them, so only the joins of the fan deck are listed.",
+  "Softness, grain and small smears that come only from the small size of the draft."
+ ],
+ "issues": [
+  {
+   "title": "The transistor is revealed in silence",
+   "frames": [
+    1191,
+    1200,
+    1215,
+    1230,
+    1260,
+    1295
+   ],
+   "whats_wrong": "(Film frames.) The sound is completely off from 1192 to 1210, still at -64 dB at 1215 and -45 dB at 1230, and averages -40 dB until 1295. For four seconds the goal of the whole journey plays to near silence and feels like a fault.",
+   "what_reality_shows": "The silence before the main pulse (757-772) works because it is short and something answers it.",
+   "suggested_fix": "Keep about 12 to 18 frames of silence as a breath. Then let the note of the crystal be clearly audible (about -30 dB) when the first gold edge appears at 1215-1220, and at -24 to -20 dB by 1240.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "editor",
+    "viewer"
+   ],
+   "checked": "Confirmed by measurement."
+  },
+  {
+   "title": "The loudest moment is the tin pulse, not the finale",
+   "frames": [
+    774,
+    781,
+    1341,
+    1428,
+    1464
+   ],
+   "whats_wrong": "(Film frames.) The main pulse is at about -7 dB, the waves in the crystal at -21 and the arrival in the white at -18. The film spends its climax in the middle.",
+   "what_reality_shows": "The whole film averages -17 LUFS, so the finale is no louder than the average.",
+   "suggested_fix": "Take the pulse down by 3 to 4 dB and lift the finale by 5 to 6 dB, so that the arrival in the white (1455-1465) is the loudest and widest moment.",
+   "severity": "noticeable",
+   "raised_by": [
+    "editor"
+   ],
+   "checked": "Confirmed by measurement."
+  }
+ ]
+}

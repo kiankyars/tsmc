@@ -1,0 +1,8 @@
+plenum ready 10:11
+wafer ready 10:32
+source ready 10:56
+transistor ready 10:59
+cleanroom ready 11:25
+crystal ready 11:35
+wiring ready 22:28 (23 Dec)
+optics ready 22:40 (23 Dec)

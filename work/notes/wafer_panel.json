@@ -1,0 +1,203 @@
+{
+ "keep": [
+  "Wafer to wiring (wafer 119-132, wiring 1-11): same view width (54 micrometres on both sides) and the same growth of 12 to 14 % per frame. This is the model for all other joins.",
+  "Wafer 9-49: the wafer gains its pattern stroke by stroke. Wafer 22-96: the strong rainbow, which is real.",
+  "The circle that comes back in every world (pond, fan, bowl, lens, wafer, atom) and the ruler running backwards in the rewind."
+ ],
+ "rejected": [
+  "Trim about 36 frames from the vehicle passage (cleanroom 121-185): a matter of taste, and it would cost a passage that engineer, viewer and the cleanroom supervisor name as a strength.",
+  "The violet and turquoise and the fog at the pond are invented: the real lake photos show both. Only their shape and place are wrong, and that is listed.",
+  "Regrade the yellow hall towards lemon and lift it a third of a stop: measured against nine photos the hue is right. Only the missing blue and the dark ceiling are listed.",
+  "Drop the exposure arc because nothing would be visible during exposure: the brief asks for an arc that sweeps field by field, and three experts love it. Only its hard blinking is listed.",
+  "The rainbow on the wafer is too strong: real wafer photos are just as strong. Only the continuous neon bars are listed.",
+  "Ragged bubbles of the plasma are beautiful and should stay (viewer, motion): the photos show smooth shells without threads. The rhythm of the pulses stays.",
+  "The holes in the vehicle cover look random: the real vehicle has the same irregular pattern.",
+  "The middle levels of the wiring need long wires: the references show mostly short pieces with round ends there.",
+  "Glass is missing between the wires: the brief shows the city with the glass etched away, with thin films and haze.",
+  "The blue-grey metal at the bottom of the wiring is wrong: it is the cobalt skin and correct. Only a bridge is suggested, as polish.",
+  "The bare copper coils and the pocketed back of the mirror look unfinished: they are the best materials of the optics shot.",
+  "The fins are missing in the reflection of the hero droplet: they are visible in still 178.",
+  "The haze pops at wiring 69 to 70 (film 1102 to 1103): not visible there. The other three places are listed.",
+  "The office windows are flat bright strips: the real photo looks the same.",
+  "Light all the trees in the park: the brief wants almost black crowns. Only their outlines are listed.",
+  "Standing pictures, jumps and single-frame flashes at film 1-237, 332-556, 1005-1033 and 1538-1584: these are held stand-in pictures of the draft, not findings.",
+  "The fan deck itself, the way out of the cleanroom (film 530-560), the small droplet (film 697-715) and the flat disc (film 755-773): the director is already redoing them, so only the joins of the fan deck are listed.",
+  "Softness, grain and small smears that come only from the small size of the draft."
+ ],
+ "issues": [
+  {
+   "title": "The landing on the copper looks like cut paper",
+   "frames": [
+    104,
+    110,
+    118,
+    126
+   ],
+   "whats_wrong": "The top metal appears as jagged paper octagons on something like a wooden blind, covered with a drawn hatching. This is the picture on which the whole dive lands.",
+   "what_reality_shows": "Top metal is thick polished copper: clean bevelled polygons, peach to pink with bright highlights, fine metal grain, and rows of small dummy squares in the gaps.",
+   "suggested_fix": "Clean bevelled polygons with contact shadows, metal grain, peach copper with moving highlights, dummy squares. Use the copper of the wiring shot from the start and let the last rainbow traces fade over 10 to 15 frames.",
+   "severity": "ruins it",
+   "raised_by": [
+    "supervisor_optics_wafer",
+    "viewer",
+    "editor"
+   ],
+   "checked": "Confirmed at full size in stills 110 and 126. Film 1005-1033 is partly a held picture, so the motion must be judged later; the drawing itself is wrong."
+  },
+  {
+   "title": "Lens to wafer: empty lilac, then thrown back to half size",
+   "frames": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    9,
+    14
+   ],
+   "whats_wrong": "The first four frames are empty lilac (175 to 182 of 255, never white). The optics end at a view of .24 m growing 11 % per frame; the wafer starts at a view of .51 m growing 0 to .5 %. So we are thrown back and stop. What appears first is a porthole with a violet lamp in it; the slit comes only at 9 and lies across.",
+   "what_reality_shows": "Coming out of the last mirror one would see the wafer at once, at the same distance and speed, with the slit already burning on it.",
+   "suggested_fix": "Same height and view width on both sides of the join, brake over 20 to 30 frames, no completely empty frame, wafer and slit recognisable in the first frame.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "motion",
+    "editor",
+    "supervisor_optics_wafer",
+    "viewer"
+   ],
+   "checked": "Confirmed frame by frame and by the camera data. Unchanged in the newer cut."
+  },
+  {
+   "title": "The wafer hops sideways",
+   "frames": [
+    28,
+    29,
+    30,
+    35,
+    36,
+    37,
+    42,
+    43,
+    44
+   ],
+   "whats_wrong": "The whole picture jerks sideways by 6 to 10 pixels in two frames at each step, against 1 to 3 pixels in between. It looks like a fault in the film, not like a moving stage.",
+   "what_reality_shows": "The stage moves, the camera does not. A step goes over a whole field and is eased.",
+   "suggested_fix": "In /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/shots/wafer.py, line 15, set KICK from .24 to 0, or fix the camera to the machine and let the stage step one whole field, eased over 4 to 5 frames.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "motion"
+   ],
+   "checked": "Confirmed by measuring the shift between frames."
+  },
+  {
+   "title": "The chip is covered in capital letters",
+   "frames": [
+    26,
+    50,
+    76,
+    86
+   ],
+   "whats_wrong": "The blocks on the chip are drawn as I and T shapes that read as letters, clearest in still 76.",
+   "what_reality_shows": "Chip photos show rectangles of different size packed edge to edge, with fine stripes and grids inside.",
+   "suggested_fix": "In core() in /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/shots/wafer_chip.py, line 206, replace the shapes by packed rectangles with fine inner structure.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_optics_wafer"
+   ],
+   "checked": "Confirmed at full size in still 76."
+  },
+  {
+   "title": "The exposure arc is a blinking sticker",
+   "frames": [
+    9,
+    13,
+    16,
+    20,
+    23,
+    27,
+    31,
+    34,
+    38,
+    41,
+    45,
+    49
+   ],
+   "whats_wrong": "The bright arc switches on and off six times within 41 frames, about 3.5 times a second, with hard edges. The first field glows like a card.",
+   "what_reality_shows": "The light scans across a field continuously, the stage steps, the next field follows. The brief wants an arc that sweeps field by field.",
+   "suggested_fix": "Keep the arc, three experts love it. Soft edges, let it run through a field without switching off hard, dim rather than cut during the step, and let the field stay slightly changed, not glowing.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_optics_wafer",
+    "viewer"
+   ],
+   "checked": "Confirmed frame by frame."
+  },
+  {
+   "title": "Memory and bumps look like a colour chart with polka dots",
+   "frames": [
+    84,
+    92,
+    102
+   ],
+   "whats_wrong": "In still 92 the blocks are flat colour patches with even dots on them.",
+   "what_reality_shows": "Colours on a chip come from fine lines and change with the angle inside each block; pads are metal, with shading.",
+   "suggested_fix": "Colour from line spacing and angle, with a gradient inside each block, and bumps as small metal domes with one highlight each.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_optics_wafer",
+    "engineer"
+   ],
+   "checked": "Confirmed at full size in still 92."
+  },
+  {
+   "title": "Neon ladder and torn scratches",
+   "frames": [
+    36,
+    46,
+    60,
+    76
+   ],
+   "whats_wrong": "On the right a ladder of continuous neon bars, and the pattern edges look furry and torn.",
+   "what_reality_shows": "The rainbow on wafers is strong but breaks at every chip and block; there are no continuous neon bars.",
+   "suggested_fix": "Break the colour at chip borders, take the most saturated bars down, more samples on the pattern edges.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_optics_wafer"
+   ],
+   "checked": "Confirmed in stills 46 and 60."
+  },
+  {
+   "title": "The ring round the wafer looks drawn",
+   "frames": [
+    8,
+    30,
+    48
+   ],
+   "whats_wrong": "The ring is an even line, and the edge of the wafer never catches the light.",
+   "what_reality_shows": "A wafer has a polished rounded edge that glints as the light moves, and a notch.",
+   "suggested_fix": "Rounded polished edge with a travelling glint, a small shadow gap to the ring, and the notch.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_optics_wafer"
+   ],
+   "checked": "Confirmed at full size in still 30."
+  },
+  {
+   "title": "Small things to tidy",
+   "frames": [
+    14,
+    46,
+    92
+   ],
+   "whats_wrong": "A slab that looks bolted on, gold strips like cut with scissors, isolated digits, and block shapes that happen to form a face.",
+   "what_reality_shows": "Test structures sit in narrow lines between the chips.",
+   "suggested_fix": "Move or replace the single pieces.",
+   "severity": "polish",
+   "raised_by": [
+    "engineer",
+    "supervisor_optics_wafer"
+   ],
+   "checked": "Not checked one by one, polish only."
+  }
+ ]
+}

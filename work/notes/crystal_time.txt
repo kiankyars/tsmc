@@ -1,0 +1,10 @@
+09:20, crystal of light, new version (not installed yet), measured with 4 threads on the busy machine, 2560x1080, one whole frame:
+  frame 160 (inside the crystal)   51 s wall, 169 s of processor time
+  frame 180 (the atom from outside) 44 s wall, 149 s
+  frame 226 (innermost shell)       67 s wall, 190 s
+With 8 threads on a quiet machine that is about 25 to 30 s per frame. The mist is marched at 1280x540 and enlarged, points and sparks are drawn at full size.
+09:45, crystal: first version installed in shots/transistor_light.py, with the turned view (transistor_view.py) and the mask spreading from the light. N is now 280 (post/timeline.py changed too). WHITE 271, ATOM_F 172, WAVES 104, 139, 157, 194; these times stay. The solid atoms can be installed now. Look and speed still being improved; camera, mask and names will not change any more.
+11:36, crystal, FINAL version installed 11:29 (this replaces the figures of 09:20). One whole frame at 2560x1080, measured on the busy machine:
+  4 threads: frame 126 14 s wall / 48 s of processor time, 162 20 s / 62 s, 206 35 s / 70 s
+  8 threads: frame 228 20 s wall / 67 s of processor time, 240 14 s / 44 s
+So all 187 frames (94 to 280) are roughly 3 hours of processor time in total; the white ones from 268 on take less. The names, WHITE 271, ATOM_F 172 and WAVES 104, 139, 157, 194 are unchanged since 09:45. shots/transistor_light.py will not be changed any more.

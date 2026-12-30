@@ -1,0 +1,215 @@
+{
+ "keep": [
+  "Optics 50-61: the reticle with the bright arc, as an idea.",
+  "Optics 74-89 and 101-116: the amber mirror with the dark wall, plate and cables beside it, and the view down the cone to the slit. Also the copper cooling coils and the pocketed back of the mirror, the best materials of the shot."
+ ],
+ "rejected": [
+  "Trim about 36 frames from the vehicle passage (cleanroom 121-185): a matter of taste, and it would cost a passage that engineer, viewer and the cleanroom supervisor name as a strength.",
+  "The violet and turquoise and the fog at the pond are invented: the real lake photos show both. Only their shape and place are wrong, and that is listed.",
+  "Regrade the yellow hall towards lemon and lift it a third of a stop: measured against nine photos the hue is right. Only the missing blue and the dark ceiling are listed.",
+  "Drop the exposure arc because nothing would be visible during exposure: the brief asks for an arc that sweeps field by field, and three experts love it. Only its hard blinking is listed.",
+  "The rainbow on the wafer is too strong: real wafer photos are just as strong. Only the continuous neon bars are listed.",
+  "Ragged bubbles of the plasma are beautiful and should stay (viewer, motion): the photos show smooth shells without threads. The rhythm of the pulses stays.",
+  "The holes in the vehicle cover look random: the real vehicle has the same irregular pattern.",
+  "The middle levels of the wiring need long wires: the references show mostly short pieces with round ends there.",
+  "Glass is missing between the wires: the brief shows the city with the glass etched away, with thin films and haze.",
+  "The blue-grey metal at the bottom of the wiring is wrong: it is the cobalt skin and correct. Only a bridge is suggested, as polish.",
+  "The bare copper coils and the pocketed back of the mirror look unfinished: they are the best materials of the optics shot.",
+  "The fins are missing in the reflection of the hero droplet: they are visible in still 178.",
+  "The haze pops at wiring 69 to 70 (film 1102 to 1103): not visible there. The other three places are listed.",
+  "The office windows are flat bright strips: the real photo looks the same.",
+  "Light all the trees in the park: the brief wants almost black crowns. Only their outlines are listed.",
+  "Standing pictures, jumps and single-frame flashes at film 1-237, 332-556, 1005-1033 and 1538-1584: these are held stand-in pictures of the draft, not findings.",
+  "The fan deck itself, the way out of the cleanroom (film 530-560), the small droplet (film 697-715) and the flat disc (film 755-773): the director is already redoing them, so only the joins of the fan deck are listed.",
+  "Softness, grain and small smears that come only from the small size of the draft."
+ ],
+ "issues": [
+  {
+   "title": "Violet light like a theatre curtain",
+   "frames": [
+    19,
+    20,
+    50,
+    62,
+    80,
+    101
+   ],
+   "whats_wrong": "Glowing violet beams with stripes hang through the picture: still 50 at (1080-1700,250-1080), still 80 at (640-1500,0-600). They cover the mirrors, which are the real subject.",
+   "what_reality_shows": "In a vacuum light is only seen where it hits something. The brief calls glowing violet beams the cliche insiders laugh at.",
+   "suggested_fix": "In /private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/shots/optics.py, line 121, set streak and crisp to 0 and the power to about a tenth. Show the light on mirrors, slit and edges instead.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_optics_wafer"
+   ],
+   "checked": "Confirmed at full size in stills 20, 50 and 80. Raised by one expert only, but the brief is on their side."
+  },
+  {
+   "title": "The facet mirrors look like stacks of coins",
+   "frames": [
+    5,
+    8,
+    20,
+    34,
+    41
+   ],
+   "whats_wrong": "The mirror strips glitter like fairy lights and read as piles of coins. They also slide about 14 pixels per frame with a spacing of 10, so they flicker instead of moving.",
+   "what_reality_shows": "The strips are polished mirrors a few centimetres long. Together they show one clear, broken-up picture of their surroundings.",
+   "suggested_fix": "Set the haze of the facet mirror from .15 to 0 (same file, line 50), let all strips reflect one readable scene, and slow the sideways slide to well under half the spacing.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_optics_wafer",
+    "viewer",
+    "motion"
+   ],
+   "checked": "Confirmed in stills 8, 20 and 34 and in the film."
+  },
+  {
+   "title": "Entry and exit are empty colour screens",
+   "frames": [
+    1,
+    2,
+    3,
+    4,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117
+   ],
+   "whats_wrong": "The shot begins behind a white-lilac card through which the facets shine, and ends in a flat lilac screen. The slit stands upright in the last frames here and lies across in the wafer shot.",
+   "what_reality_shows": "The one good join of the film shows the same thing at the same size and speed on both sides.",
+   "suggested_fix": "Entry: come out of the white by exposure, not by mixing. Exit: fly into the bright slit until it fills the frame, with the same direction in both shots and at most 2 to 4 full frames.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "editor",
+    "supervisor_optics_wafer",
+    "motion",
+    "viewer"
+   ],
+   "checked": "Confirmed frame by frame. The newer cut has real white at the entry; the exit is unchanged."
+  },
+  {
+   "title": "The cone is a lavender plastic tunnel",
+   "frames": [
+    103,
+    112,
+    116
+   ],
+   "whats_wrong": "The walls round the slit are evenly lavender and smooth, and the motion blur breaks into ruler-like ticks.",
+   "what_reality_shows": "The inside of such a cone is dark machined metal with turning marks, lit only near the opening.",
+   "suggested_fix": "Dark machined metal, light only close to the slit, more steps in the motion blur. Keep the composition, editor and motion expert love it.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_optics_wafer"
+   ],
+   "checked": "Confirmed at full size in still 112."
+  },
+  {
+   "title": "Nothing comes into focus",
+   "frames": [
+    8,
+    31,
+    34,
+    41,
+    61,
+    62,
+    70,
+    96
+   ],
+   "whats_wrong": "Between the three pictures everything is confetti streaks, and even the resting points are soft.",
+   "what_reality_shows": "The brief: slow at hero moments, fast between them, and do not hide weak work in blur.",
+   "suggested_fix": "Use the extra 36 or so frames to hold three pictures (facets, reticle, amber mirror) sharp for at least 15 to 20 frames each.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_optics_wafer"
+   ],
+   "checked": "Confirmed in stills 34 and 62 and in the film. Probably already being fixed by the longer shot."
+  },
+  {
+   "title": "The reticle is small, in a corner and looks screwed together",
+   "frames": [
+    49,
+    50,
+    62
+   ],
+   "whats_wrong": "The key object sits small at the edge, has three rainbow stripes at (1290-1370,105-440) and is held by screwed clips.",
+   "what_reality_shows": "The reticle is held flat by an electrostatic chuck, without clips. Its pattern gives a muted sheen from green to red, not separate stripes.",
+   "suggested_fix": "Bring it larger and nearer to the middle, muted green-to-red sheen, no clips. Keep the arc of light on it.",
+   "severity": "noticeable",
+   "raised_by": [
+    "editor",
+    "engineer",
+    "supervisor_optics_wafer",
+    "motion"
+   ],
+   "checked": "Confirmed at full size in still 50."
+  },
+  {
+   "title": "The slit is a strip of white paper",
+   "frames": [
+    50,
+    62,
+    112
+   ],
+   "whats_wrong": "The bright arc has hard edges and even white, and in motion it falls apart into about ten bars.",
+   "what_reality_shows": "The arc is smile-shaped, brightest in the middle, with soft ends and edges.",
+   "suggested_fix": "Soft gradient across and along the arc, soft edges, more blur steps.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_optics_wafer",
+    "motion"
+   ],
+   "checked": "Confirmed in stills 50, 62 and 112."
+  },
+  {
+   "title": "The mirror glass looks like orange soap",
+   "frames": [
+    27,
+    34,
+    80,
+    95
+   ],
+   "whats_wrong": "The amber mirror is waxy and too red (hue 15 to 17 degrees), its edge is soft, and the mirror in the tower is blood red.",
+   "what_reality_shows": "Photos of real glass-ceramic mirrors: #9a7264 to #c58564, under warm light #c8641e to #e08038, hue 20 to 35 degrees, with a crisp ground edge.",
+   "suggested_fix": "Keep the composition and the warm colour, four experts love it. Move the hue to about 25 degrees, a little less saturation, a crisp ground edge, less glow inside the glass.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_optics_wafer"
+   ],
+   "checked": "Confirmed but moderate: a correction of colour and edge, not a rebuild."
+  },
+  {
+   "title": "The pupil mirror never reads",
+   "frames": [
+    94,
+    96,
+    104
+   ],
+   "whats_wrong": "The mirror with its many small facets looks like the bars of an equaliser, in still 96 at (2195-2420,680-980), and is gone before anyone understands it.",
+   "what_reality_shows": "About 800 round buttons, 10 mm each, on a round plate, glittering one by one.",
+   "suggested_fix": "Round buttons on a round plate, nearer to us, with single glints that come and go, and a few frames more.",
+   "severity": "noticeable",
+   "raised_by": [
+    "engineer",
+    "supervisor_optics_wafer"
+   ],
+   "checked": "Confirmed at full size in still 96."
+  },
+  {
+   "title": "Small things to tidy",
+   "frames": [
+    80,
+    96
+   ],
+   "whats_wrong": "The floor behind the dish is empty black, the polished face of the first mirror looks like a window pane, the holes in a plate look like coins, and a black cross runs into a label.",
+   "what_reality_shows": "Holes are dark with a lit inner edge; a polished mirror shows its surroundings upside down and curved.",
+   "suggested_fix": "Give the holes depth, curve the reflection, move the label.",
+   "severity": "polish",
+   "raised_by": [
+    "supervisor_optics_wafer"
+   ],
+   "checked": "Seen in passing, not worth time before the rest is done."
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "keep": [
+  "Transistor 35-104: the end of the sheet and the rows of atoms (still 60 is one of the best pictures), and the channel that opens round the light (87-114).",
+  "Transistor 142-175 and 190-241: the idea of orange waves running through the bonds, the atom with its orange bonds, and the different sizes of the shells."
+ ],
+ "rejected": [
+  "Trim about 36 frames from the vehicle passage (cleanroom 121-185): a matter of taste, and it would cost a passage that engineer, viewer and the cleanroom supervisor name as a strength.",
+  "The violet and turquoise and the fog at the pond are invented: the real lake photos show both. Only their shape and place are wrong, and that is listed.",
+  "Regrade the yellow hall towards lemon and lift it a third of a stop: measured against nine photos the hue is right. Only the missing blue and the dark ceiling are listed.",
+  "Drop the exposure arc because nothing would be visible during exposure: the brief asks for an arc that sweeps field by field, and three experts love it. Only its hard blinking is listed.",
+  "The rainbow on the wafer is too strong: real wafer photos are just as strong. Only the continuous neon bars are listed.",
+  "Ragged bubbles of the plasma are beautiful and should stay (viewer, motion): the photos show smooth shells without threads. The rhythm of the pulses stays.",
+  "The holes in the vehicle cover look random: the real vehicle has the same irregular pattern.",
+  "The middle levels of the wiring need long wires: the references show mostly short pieces with round ends there.",
+  "Glass is missing between the wires: the brief shows the city with the glass etched away, with thin films and haze.",
+  "The blue-grey metal at the bottom of the wiring is wrong: it is the cobalt skin and correct. Only a bridge is suggested, as polish.",
+  "The bare copper coils and the pocketed back of the mirror look unfinished: they are the best materials of the optics shot.",
+  "The fins are missing in the reflection of the hero droplet: they are visible in still 178.",
+  "The haze pops at wiring 69 to 70 (film 1102 to 1103): not visible there. The other three places are listed.",
+  "The office windows are flat bright strips: the real photo looks the same.",
+  "Light all the trees in the park: the brief wants almost black crowns. Only their outlines are listed.",
+  "Standing pictures, jumps and single-frame flashes at film 1-237, 332-556, 1005-1033 and 1538-1584: these are held stand-in pictures of the draft, not findings.",
+  "The fan deck itself, the way out of the cleanroom (film 530-560), the small droplet (film 697-715) and the flat disc (film 755-773): the director is already redoing them, so only the joins of the fan deck are listed.",
+  "Softness, grain and small smears that come only from the small size of the draft."
+ ],
+ "issues": [
+  {
+   "title": "The climax: a centred star stands still for about 70 frames",
+   "frames": [
+    98,
+    110,
+    120,
+    134,
+    150,
+    160,
+    180,
+    187
+   ],
+   "whats_wrong": "From 98 to 180 the light sits in the exact middle at the same size, and the scale bar stays at .1 nm. The view width stops shrinking at 2.4 nm from 113 on. The picture is perfectly mirror-symmetrical, with neon tubes, like a kaleidoscope. After a minute of falling, the fall ends here.",
+   "what_reality_shows": "The view along the open channels of silicon is real, but a lens slightly off the axis never sees it perfectly symmetrical. The brief wants electrons as a soft streaming density, not neon, and a picture that is breathtaking and calm.",
+   "suggested_fix": "Keep falling past single atoms. Put the axis at about a third of the frame and turn the view slightly, so that the symmetry breaks. Draw the electrons as a soft streaming cloud instead of tubes, and let the waves grow in size towards the one atom we end in.",
+   "severity": "ruins it",
+   "raised_by": [
+    "editor",
+    "supervisor_wiring_transistor",
+    "viewer"
+   ],
+   "checked": "Confirmed in still 150, in the film, and up to frame 123 from the camera data."
+  },
+  {
+   "title": "The atom is a firework and gets darker as we arrive",
+   "frames": [
+    198,
+    215,
+    230,
+    240,
+    247,
+    257,
+    260
+   ],
+   "whats_wrong": "The cloud round the atom is made of sparks. Brightness falls from 83 to 35 of 255 (198 to 230) while we come closer, the white dot in the middle never grows, and only in the last ten frames does everything jump to white.",
+   "what_reality_shows": "Pictures of electron density are soft clouds with shells, denser towards the middle. The brief says not neon and not toy balls.",
+   "suggested_fix": "A soft cloud with faint shells. The bright dot grows steadily from 198 on, brightness rises without a dip into the white, and the speed keeps going up to the end.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_wiring_transistor",
+    "editor",
+    "engineer",
+    "motion"
+   ],
+   "checked": "Confirmed in stills 215 and 240 and by brightness."
+  },
+  {
+   "title": "The join from the wiring: black, then somewhere else",
+   "frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9
+   ],
+   "whats_wrong": "About six frames are black. The wiring ends at a view of 84 nm, the transistor starts at 195 nm, so the scale bar runs backwards, and we look at a new place from the side.",
+   "what_reality_shows": "In the join from wafer to wiring size, speed and direction are the same on both sides.",
+   "suggested_fix": "Keep one blue point burning through the dark and fly into it. Start at the same view width (about 85 nm) and speed, at most two black frames, and turn to the three-quarter view over 20 to 30 frames.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "editor",
+    "supervisor_wiring_transistor",
+    "motion",
+    "viewer"
+   ],
+   "checked": "Confirmed by brightness (at most 1 of 255 at film 1197-1202) and by the camera data."
+  },
+  {
+   "title": "The balls dissolve into light by a plain cross-fade",
+   "frames": [
+    102,
+    104,
+    110,
+    114,
+    116
+   ],
+   "whats_wrong": "Points of light are drawn on top of balls that should hide them, and the two pictures are simply mixed.",
+   "what_reality_shows": "The brief wants the atoms themselves to turn into light.",
+   "suggested_fix": "Let the balls hide what is behind them, and let each ball dissolve on its own, beginning at the axis and moving outwards. Keep the opening channel, everyone loves it.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_wiring_transistor"
+   ],
+   "checked": "Confirmed at full size in stills 104 and 114."
+  },
+  {
+   "title": "Wagon wheel: the rows of atoms stand still or run backwards",
+   "frames": [
+    36,
+    38,
+    40,
+    42,
+    44,
+    46,
+    48
+   ],
+   "whats_wrong": "The gold edge beside the rows moves 7 to 12 pixels per frame, but the atoms repeat about every 14 pixels, so the step is more than half a repeat and the eye sees the rows stand or run back.",
+   "what_reality_shows": "The brief: advance per frame well under half the repeat, or clearly blurred.",
+   "suggested_fix": "Slow this passage to under 5 pixels per frame, or blur the rows fully until they become lines and only then slow down.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "motion"
+   ],
+   "checked": "Confirmed by comparing neighbouring frames."
+  },
+  {
+   "title": "Bead embroidery and white popcorn",
+   "frames": [
+    14,
+    24,
+    40,
+    51
+   ],
+   "whats_wrong": "The rows of atoms look like sewn-on beads, the insulation like popcorn, the silver is burnt out, and in still 40 the sheet hovers over a black trench at (1500-2100,830-930).",
+   "what_reality_shows": "Atom models that convince have soft light, contact shadows between neighbours and quiet surfaces. Nothing hovers.",
+   "suggested_fix": "Soft light from one side, contact shadows, silver down by about a stop, and fill the trench with the gate that wraps the sheet.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "supervisor_wiring_transistor"
+   ],
+   "checked": "Confirmed at full size in stills 14, 24 and 40. The relighting is already under way; the black trench needs its own fix."
+  },
+  {
+   "title": "Grey ball bearings",
+   "frames": [
+    78,
+    92,
+    102
+   ],
+   "whats_wrong": "Close up, the silicon atoms are chrome balls with sharp reflections.",
+   "what_reality_shows": "The brief: not plastic toy balls. Convincing pictures show atoms with a soft surface, slightly see-through at the rim.",
+   "suggested_fix": "Soft, slightly translucent surface with a cool light rim, no sharp reflections, and a little more transparency the closer we come.",
+   "severity": "noticeable",
+   "raised_by": [
+    "viewer",
+    "supervisor_wiring_transistor"
+   ],
+   "checked": "Confirmed at full size in stills 78 and 92."
+  },
+  {
+   "title": "The orange waves flash",
+   "frames": [
+    141,
+    144,
+    159,
+    167,
+    188,
+    198
+   ],
+   "whats_wrong": "Each wave brightens the picture within 4 to 5 frames and crosses it in about 8, so it reads as a flash and not as a wave.",
+   "what_reality_shows": "The brief wants this part breathtaking and calm.",
+   "suggested_fix": "Keep the idea, viewer and editor love it. Let each wave take 20 to 30 frames, hold its brightness down, and let the waves grow in size towards the atom.",
+   "severity": "noticeable",
+   "raised_by": [
+    "supervisor_wiring_transistor",
+    "motion"
+   ],
+   "checked": "Confirmed by brightness (54 to 72 of 255 from 139 to 144, 57 to 74 from 159 to 167, 55 to 83 from 188 to 198)."
+  },
+  {
+   "title": "White sparks twinkle between the atoms",
+   "frames": [
+    80,
+    84,
+    88
+   ],
+   "whats_wrong": "Single white points flash up for one frame.",
+   "what_reality_shows": "Highlights on round atoms travel, they do not twinkle.",
+   "suggested_fix": "Limit the brightest points before denoising, or use softer lights.",
+   "severity": "polish",
+   "raised_by": [
+    "supervisor_wiring_transistor"
+   ],
+   "checked": "Confirmed, but small."
+  },
+  {
+   "title": "The inner spacers look like black holes",
+   "frames": [
+    7,
+    31
+   ],
+   "whats_wrong": "The small pieces between gate and contact are black.",
+   "what_reality_shows": "In electron microscope pictures they are pale crescents.",
+   "suggested_fix": "Make them a pale, matt insulator.",
+   "severity": "polish",
+   "raised_by": [
+    "engineer"
+   ],
+   "checked": "Not checked further, polish only."
+  }
+ ]
+}

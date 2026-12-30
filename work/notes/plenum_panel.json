@@ -1,0 +1,72 @@
+{
+ "keep": [
+  "Plenum 4-60: the look into the fan with inlet, hub and pleats from close up."
+ ],
+ "rejected": [
+  "Trim about 36 frames from the vehicle passage (cleanroom 121-185): a matter of taste, and it would cost a passage that engineer, viewer and the cleanroom supervisor name as a strength.",
+  "The violet and turquoise and the fog at the pond are invented: the real lake photos show both. Only their shape and place are wrong, and that is listed.",
+  "Regrade the yellow hall towards lemon and lift it a third of a stop: measured against nine photos the hue is right. Only the missing blue and the dark ceiling are listed.",
+  "Drop the exposure arc because nothing would be visible during exposure: the brief asks for an arc that sweeps field by field, and three experts love it. Only its hard blinking is listed.",
+  "The rainbow on the wafer is too strong: real wafer photos are just as strong. Only the continuous neon bars are listed.",
+  "Ragged bubbles of the plasma are beautiful and should stay (viewer, motion): the photos show smooth shells without threads. The rhythm of the pulses stays.",
+  "The holes in the vehicle cover look random: the real vehicle has the same irregular pattern.",
+  "The middle levels of the wiring need long wires: the references show mostly short pieces with round ends there.",
+  "Glass is missing between the wires: the brief shows the city with the glass etched away, with thin films and haze.",
+  "The blue-grey metal at the bottom of the wiring is wrong: it is the cobalt skin and correct. Only a bridge is suggested, as polish.",
+  "The bare copper coils and the pocketed back of the mirror look unfinished: they are the best materials of the optics shot.",
+  "The fins are missing in the reflection of the hero droplet: they are visible in still 178.",
+  "The haze pops at wiring 69 to 70 (film 1102 to 1103): not visible there. The other three places are listed.",
+  "The office windows are flat bright strips: the real photo looks the same.",
+  "Light all the trees in the park: the brief wants almost black crowns. Only their outlines are listed.",
+  "Standing pictures, jumps and single-frame flashes at film 1-237, 332-556, 1005-1033 and 1538-1584: these are held stand-in pictures of the draft, not findings.",
+  "The fan deck itself, the way out of the cleanroom (film 530-560), the small droplet (film 697-715) and the flat disc (film 755-773): the director is already redoing them, so only the joins of the fan deck are listed.",
+  "Softness, grain and small smears that come only from the small size of the draft."
+ ],
+ "issues": [
+  {
+   "title": "Roof to fan deck: the fall stops dead and starts again square",
+   "frames": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "whats_wrong": "The exterior ends in a tilted roof (about 22 degrees) with the hatch upper left, and we never enter it. We arrive at 3.5 to 3.8 m per frame, with the picture growing by 45 % per frame and more. Then comes black (film 241), and the next picture is a straight, centred shaft in which the camera moves only .13 m per frame.",
+   "what_reality_shows": "A camera that falls through a hole in a roof sees the thickness of the slab, its ribs and edges rush past the frame. It does not lose speed and tilt within three frames.",
+   "suggested_fix": "Finish the bank by exterior 230-236, or start the deck at the same 22 degrees and unwind it over 20 to 30 frames. Fly into the hatch itself and let slab edge and ribs sweep past. Arrive at 1.5 to 2 m per frame and brake over 15 to 20 frames. One fully dark frame is enough. Since the deck is being rebuilt, build this in now.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "motion",
+    "supervisor_exterior_plenum",
+    "editor",
+    "viewer"
+   ],
+   "checked": "Confirmed: brightness 69, 27, 7, 0, 27 of 255 at film 238 to 242, speeds read from the camera data. The roof picture in the draft is a held still, so look at the last metres again once it is rendered."
+  },
+  {
+   "title": "Fan to white: a cut, then an empty card",
+   "frames": [
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+   ],
+   "whats_wrong": "From 54 to 55 the picture jumps from the dark fan to a light grey field (brightness 73 to 168 of 255 in one frame). Then follow six identical empty frames at 201 of 255 (film 295-300), which is grey, not white.",
+   "what_reality_shows": "A filter lit from the cleanroom side gets brighter steadily as we come closer, while rim, guard and pleats pass the edges of the frame. The brief asks for soft pure white and not a hard flash.",
+   "suggested_fix": "Let the light grow from about frame 49, let hub rim, guard and pleats pass the edges, then 2 to 4 frames of real white, with the same speed on both sides.",
+   "severity": "clearly fake or wrong",
+   "raised_by": [
+    "motion",
+    "editor",
+    "supervisor_exterior_plenum",
+    "supervisor_cleanroom_source",
+    "viewer"
+   ],
+   "checked": "Confirmed frame by frame. The newer cut (/private/tmp/claude-501/s/198567252156/scratchpad/frozen/d1/work/draft0b.mp4) reaches real white, but still jumps from 54 to 55 and holds about six empty frames."
+  }
+ ]
+}
